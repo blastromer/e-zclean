@@ -1,0 +1,439 @@
+zip,type,decommissioned,primary_city,acceptable_cities,unacceptable_cities,state,county,timezone,area_codes,world_region,country,latitude,longitude,irs_estimated_population
+06001,STANDARD,0,Avon,,,CT,Hartford County,America/New_York,"860, 959",NA,US,41.8,-72.83,18620
+06002,STANDARD,0,Bloomfield,,,CT,Hartford County,America/New_York,"860, 959",NA,US,41.81,-72.73,19420
+06006,UNIQUE,0,Windsor,,Northeast Area,CT,Hartford County,America/New_York,860,NA,US,41.85,-72.65,0
+06010,STANDARD,0,Bristol,,Forestville,CT,Hartford County,America/New_York,"203, 475, 860, 959",NA,US,41.68,-72.94,53180
+06011,PO BOX,0,Bristol,,,CT,Hartford County,America/New_York,860,NA,US,41.68,-72.94,861
+06013,STANDARD,0,Burlington,Unionville,,CT,Hartford County,America/New_York,"860, 959",NA,US,41.76,-72.96,9640
+06016,STANDARD,0,Broad Brook,"Melrose, Windsorville",,CT,Hartford County,America/New_York,"860, 959",NA,US,41.9,-72.54,5540
+06018,STANDARD,0,Canaan,,"No Canaan, North Canaan",CT,Litchfield County,America/New_York,"413, 860, 959",NA,US,42.03,-73.33,2130
+06019,STANDARD,0,Canton,Collinsville,,CT,Hartford County,America/New_York,"860, 959",NA,US,41.86,-72.9,9520
+06020,PO BOX,0,Canton Center,,Cherry Brook,CT,Hartford County,America/New_York,"860, 959",NA,US,41.86,-72.91,183
+06021,STANDARD,0,Colebrook,,Colbrook,CT,Litchfield County,America/New_York,"413, 860, 959",NA,US,42.02,-73.1,1280
+06022,PO BOX,0,Collinsville,,,CT,Hartford County,America/New_York,"860, 959",NA,US,41.87,-72.93,162
+06023,STANDARD,0,East Berlin,,,CT,Hartford County,America/New_York,"860, 959",NA,US,41.61,-72.72,1260
+06024,STANDARD,0,East Canaan,,,CT,Litchfield County,America/New_York,"860, 959",NA,US,42,-73.28,450
+06025,PO BOX,0,East Glastonbury,E Glastonbury,E Glstnbry,CT,Hartford County,America/New_York,860,NA,US,41.7,-72.54,123
+06026,STANDARD,0,East Granby,,,CT,Hartford County,America/New_York,"860, 959",NA,US,41.93,-72.71,5110
+06027,STANDARD,0,East Hartland,,,CT,Hartford County,America/New_York,"413, 860, 959",NA,US,42,-72.94,1340
+06028,PO BOX,0,East Windsor Hill,E Windsor Hl,,CT,Hartford County,America/New_York,860,NA,US,41.87,-72.67,65
+06029,STANDARD,0,Ellington,,,CT,Tolland County,America/New_York,"860, 959",NA,US,41.9,-72.46,15550
+06030,UNIQUE,0,Farmington,,University Of Ct Health Ctr,CT,Hartford County,America/New_York,860,NA,US,41.71,-72.83,0
+06031,STANDARD,0,Falls Village,,South Canaan,CT,Litchfield County,America/New_York,"860, 959",NA,US,41.95,-73.36,1020
+06032,STANDARD,0,Farmington,,"Talcott Village, The Exchange At Talcott Vill, West Farms Mall",CT,Hartford County,America/New_York,"860, 959",NA,US,41.71,-72.83,17780
+06033,STANDARD,0,Glastonbury,,,CT,Hartford County,America/New_York,"860, 959",NA,US,41.7,-72.6,28530
+06034,PO BOX,0,Farmington,,,CT,Hartford County,America/New_York,860,NA,US,41.71,-72.83,291
+06035,STANDARD,0,Granby,,,CT,Hartford County,America/New_York,"413, 860, 959",NA,US,41.95,-72.78,7310
+06037,STANDARD,0,Berlin,Kensington,Kenington,CT,Hartford County,America/New_York,"203, 475, 860, 959",NA,US,41.62,-72.77,18210
+06039,STANDARD,0,Lakeville,,Hotchkiss School,CT,Litchfield County,America/New_York,"518, 838, 860, 959",NA,US,41.94,-73.43,1950
+06040,STANDARD,0,Manchester,,,CT,Hartford County,America/New_York,"860, 959",NA,US,41.78,-72.51,30750
+06041,UNIQUE,0,Manchester,,Jc Penney Co,CT,Hartford County,America/New_York,860,NA,US,41.78,-72.51,29
+06042,STANDARD,0,Manchester,,,CT,Hartford County,America/New_York,"860, 959",NA,US,41.79,-72.53,20940
+06043,STANDARD,0,Bolton,,,CT,Tolland County,America/New_York,"860, 959",NA,US,41.76,-72.43,4700
+06045,PO BOX,0,Manchester,,,CT,Hartford County,America/New_York,860,NA,US,41.78,-72.51,676
+06050,PO BOX,0,New Britain,,,CT,Hartford County,America/New_York,860,NA,US,41.67,-72.78,1273
+06051,STANDARD,0,New Britain,,New Brit,CT,Hartford County,America/New_York,"860, 959",NA,US,41.67,-72.78,24670
+06052,STANDARD,0,New Britain,,,CT,Hartford County,America/New_York,"860, 959",NA,US,41.66,-72.8,6900
+06053,STANDARD,0,New Britain,,,CT,Hartford County,America/New_York,"860, 959",NA,US,41.69,-72.79,27650
+06057,STANDARD,0,New Hartford,,"Bakersville, Nepaug",CT,Litchfield County,America/New_York,"860, 959",NA,US,41.87,-72.97,6230
+06058,STANDARD,0,Norfolk,,,CT,Litchfield County,America/New_York,"413, 860, 959",NA,US,41.99,-73.19,1360
+06059,PO BOX,0,North Canton,,,CT,Hartford County,America/New_York,"860, 959",NA,US,41.89,-72.89,138
+06060,STANDARD,0,North Granby,,,CT,Hartford County,America/New_York,"413, 860, 959",NA,US,42.01,-72.84,2510
+06061,PO BOX,0,Pine Meadow,,,CT,Litchfield County,America/New_York,"860, 959",NA,US,41.88,-72.97,290
+06062,STANDARD,0,Plainville,,,CT,Hartford County,America/New_York,"860, 959",NA,US,41.67,-72.86,15780
+06063,STANDARD,0,Barkhamsted,"Pleasant Valley, Pleasant Vly, Winsted",,CT,Litchfield County,America/New_York,"860, 959",NA,US,41.93,-72.97,3070
+06064,PO BOX,0,Poquonock,,,CT,Hartford County,America/New_York,860,NA,US,41.87,-72.67,201
+06065,STANDARD,0,Riverton,,,CT,Hartford County,America/New_York,"860, 959",NA,US,41.97,-73.01,670
+06066,STANDARD,0,Vernon Rockville,"Vernon, Vernon Rockvl","Rockville, Talcottville, Turnpike",CT,Tolland County,America/New_York,"860, 959",NA,US,41.84,-72.45,25880
+06067,STANDARD,0,Rocky Hill,,,CT,Hartford County,America/New_York,"860, 959",NA,US,41.66,-72.63,18530
+06068,STANDARD,0,Salisbury,,,CT,Litchfield County,America/New_York,"413, 518, 838, 860, 959",NA,US,42.01,-73.42,1220
+06069,STANDARD,0,Sharon,,"Sharon Valley, West Woods",CT,Litchfield County,America/New_York,"518, 838, 845, 860, 959",NA,US,41.87,-73.47,1940
+06070,STANDARD,0,Simsbury,,Simbury,CT,Hartford County,America/New_York,"860, 959",NA,US,41.88,-72.81,15480
+06071,STANDARD,0,Somers,,Connecticut State Prison,CT,Tolland County,America/New_York,"413, 860, 959",NA,US,41.98,-72.45,8660
+06072,PO BOX,0,Somersville,,,CT,Tolland County,America/New_York,"860, 959",NA,US,41.98,-72.49,371
+06073,STANDARD,0,South Glastonbury,S Glastonbury,,CT,Hartford County,America/New_York,"860, 959",NA,US,41.65,-72.56,5770
+06074,STANDARD,0,South Windsor,,"Bissell, Wapping",CT,Hartford County,America/New_York,"860, 959",NA,US,41.81,-72.61,26760
+06075,PO BOX,0,Stafford,,,CT,Tolland County,America/New_York,860,NA,US,41.98,-72.28,183
+06076,STANDARD,0,Stafford Springs,"Stafford Spgs, Union","Stafford Sp, West Stafford",CT,Tolland County,America/New_York,"413, 508, 774, 860, 959",NA,US,41.95,-72.3,10450
+06077,PO BOX,0,Staffordville,,,CT,Tolland County,America/New_York,860,NA,US,41.98,-72.31,175
+06078,STANDARD,0,Suffield,,,CT,Hartford County,America/New_York,"413, 860, 959",NA,US,41.98,-72.65,9900
+06079,PO BOX,0,Taconic,,Twin Lakes,CT,Litchfield County,America/New_York,"413, 860, 959",NA,US,42.03,-73.4,111
+06080,UNIQUE,0,Suffield,,Mcdougal Correctional Fclty,CT,Hartford County,America/New_York,"860, 959",NA,US,41.95,-72.64,10
+06081,STANDARD,0,Tariffville,,,CT,Hartford County,America/New_York,"860, 959",NA,US,41.91,-72.77,1240
+06082,STANDARD,0,Enfield,,"Hazardville, North Thompsonville, Scitico, Thompsonville",CT,Hartford County,America/New_York,"413, 860, 959",NA,US,41.96,-72.56,35280
+06083,PO BOX,0,Enfield,,,CT,Hartford County,America/New_York,860,NA,US,41.96,-72.56,586
+06084,STANDARD,0,Tolland,,,CT,Tolland County,America/New_York,"860, 959",NA,US,41.88,-72.36,14230
+06085,STANDARD,0,Unionville,,Lake Garda,CT,Hartford County,America/New_York,"860, 959",NA,US,41.75,-72.88,7120
+06087,UNIQUE,1,Unionville,,Accr A Data,CT,Hartford County,America/New_York,860,NA,US,41.75,-72.88,0
+06088,STANDARD,0,East Windsor,,"Scantic, Warehouse Point",CT,Hartford County,America/New_York,"860, 959",NA,US,41.91,-72.59,4140
+06089,STANDARD,0,Weatogue,,,CT,Hartford County,America/New_York,"860, 959",NA,US,41.84,-72.82,3930
+06090,STANDARD,0,West Granby,,,CT,Hartford County,America/New_York,"860, 959",NA,US,41.95,-72.86,1130
+06091,STANDARD,0,West Hartland,,,CT,Hartford County,America/New_York,"860, 959",NA,US,42,-72.97,178
+06092,STANDARD,0,West Simsbury,,,CT,Hartford County,America/New_York,"860, 959",NA,US,41.87,-72.84,4210
+06093,STANDARD,0,West Suffield,,W Suffield,CT,Hartford County,America/New_York,"413, 860, 959",NA,US,42,-72.72,3360
+06094,PO BOX,0,Winchester Center,Winchestr Ctr,Winchester,CT,Litchfield County,America/New_York,"860, 959",NA,US,41.92,-73.1,260
+06095,STANDARD,0,Windsor,,Wilson,CT,Hartford County,America/New_York,"860, 959",NA,US,41.85,-72.65,27610
+06096,STANDARD,0,Windsor Locks,,Bradley International Airpor,CT,Hartford County,America/New_York,"860, 959",NA,US,41.92,-72.65,11450
+06098,STANDARD,0,Winsted,"Winchester Center, Winchestr Ctr",Winchester,CT,Litchfield County,America/New_York,"860, 959",NA,US,41.92,-73.06,8620
+06101,STANDARD,0,Hartford,,"Htd, Htfd",CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,0
+06102,PO BOX,0,Hartford,,,CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,0
+06103,STANDARD,0,Hartford,,Central,CT,Hartford County,America/New_York,"860, 959",NA,US,41.77,-72.67,2330
+06104,PO BOX,0,Hartford,,Main Office,CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,0
+06105,STANDARD,0,Hartford,West Hartford,"Hfd, Htfd",CT,Hartford County,America/New_York,"860, 959",NA,US,41.77,-72.71,12440
+06106,STANDARD,0,Hartford,,Htfd,CT,Hartford County,America/New_York,"860, 959",NA,US,41.76,-72.68,26310
+06107,STANDARD,0,West Hartford,"Hartford, West Hartfrd","W Hartford, W Htfd",CT,Hartford County,America/New_York,"860, 959",NA,US,41.75,-72.74,18500
+06108,STANDARD,0,East Hartford,Hartford,"E Hartford, East Htfd, Forbes Village, Hartfrd, Hfd, Htfd",CT,Hartford County,America/New_York,"860, 959",NA,US,41.78,-72.62,20370
+06109,STANDARD,0,Wethersfield,Hartford,"Hfd, Htfd, Weathersfield, Weth, Wethersfld",CT,Hartford County,America/New_York,"860, 959",NA,US,41.7,-72.67,25860
+06110,STANDARD,0,West Hartford,"Hartford, West Hartfrd","Corbins Corner, Elmwood, W Hartford, W Htfd",CT,Hartford County,America/New_York,"860, 959",NA,US,41.73,-72.73,11670
+06111,STANDARD,0,Newington,Hartford,"Hfd, Htfd",CT,Hartford County,America/New_York,"860, 959",NA,US,41.68,-72.73,28040
+06112,STANDARD,0,Hartford,,"Blue Hills, Htfd",CT,Hartford County,America/New_York,"860, 959",NA,US,41.79,-72.7,16800
+06114,STANDARD,0,Hartford,,"Barry Square, Htfd",CT,Hartford County,America/New_York,"860, 959",NA,US,41.74,-72.67,20260
+06115,PO BOX,0,Hartford,,"Hfd, Htfd, Main Office",CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,35
+06117,STANDARD,0,West Hartford,"Hartford, West Hartfrd","W Hartford, W Htfd",CT,Hartford County,America/New_York,"860, 959",NA,US,41.79,-72.76,14840
+06118,STANDARD,0,East Hartford,Hartford,"E Hartford, E Htfd",CT,Hartford County,America/New_York,"860, 959",NA,US,41.76,-72.61,24240
+06119,STANDARD,0,West Hartford,"Hartford, West Hartfrd","W Hartford, W Htfd",CT,Hartford County,America/New_York,"860, 959",NA,US,41.76,-72.73,12550
+06120,STANDARD,0,Hartford,,Unity Plaza,CT,Hartford County,America/New_York,"860, 959",NA,US,41.79,-72.66,8870
+06123,PO BOX,0,Hartford,,,CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,268
+06126,PO BOX,0,Hartford,,,CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,931
+06127,PO BOX,0,West Hartford,"Hartford, West Hartfrd",W Hartford,CT,Hartford County,America/New_York,860,NA,US,41.75,-72.74,257
+06128,PO BOX,0,East Hartford,Hartford,,CT,Hartford County,America/New_York,860,NA,US,41.76,-72.61,266
+06129,PO BOX,0,Wethersfield,Hartford,"Weathersfield, Wethersfld",CT,Hartford County,America/New_York,860,NA,US,41.7,-72.67,201
+06131,PO BOX,0,Newington,Hartford,,CT,Hartford County,America/New_York,860,NA,US,41.68,-72.73,278
+06132,PO BOX,0,Hartford,,,CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,414
+06133,PO BOX,0,West Hartford,"Hartford, West Hartfrd","Elmwood, W Hartford",CT,Hartford County,America/New_York,860,NA,US,41.75,-72.74,396
+06134,PO BOX,0,Hartford,,,CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,254
+06137,PO BOX,0,West Hartford,"Bishops Cor, Bishops Corner, Hartford, West Hartfrd",W Hartford,CT,Hartford County,America/New_York,860,NA,US,41.75,-72.74,120
+06138,PO BOX,0,East Hartford,"Hartford, Silver Lane",E Hartford,CT,Hartford County,America/New_York,860,NA,US,41.76,-72.61,342
+06140,PO BOX,0,Hartford,,"Hfd, Htfd",CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,78
+06141,PO BOX,0,Hartford,,"Hfd, Htfd",CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,153
+06142,PO BOX,0,Hartford,,"Hfd, Htfd",CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,45
+06143,PO BOX,0,Hartford,,"Hfd, Htfd",CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,159
+06144,PO BOX,0,Hartford,,"Hfd, Htfd",CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,149
+06145,PO BOX,0,Hartford,,"Hfd, Htfd",CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,18
+06146,PO BOX,0,Hartford,,,CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,99
+06147,PO BOX,0,Hartford,,"Hfd, Htfd",CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,224
+06150,UNIQUE,0,Hartford,,"Bank Of America, Hartford Natl Bank, Hfd, Htfd",CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,0
+06151,UNIQUE,0,Hartford,,"Bank Of America, Hfd, Htfd",CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,0
+06152,STANDARD,0,Hartford,,"Hfd, Htfd",CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,0
+06153,UNIQUE,0,Hartford,,"Allstate, Hfd, Htfd",CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,0
+06154,UNIQUE,0,Hartford,,"C T Mutual Insurance Co, Hfd, Htfd",CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,0
+06155,UNIQUE,0,Hartford,,"Hartford Insurance Group, Hfd, Htfd",CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,0
+06156,UNIQUE,0,Hartford,,"Aetna Life, Hfd, Htfd",CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,0
+06160,UNIQUE,0,Hartford,,"Aetna Insurance, Hfd, Htfd",CT,Hartford County,America/New_York,860,NA,US,41.77,-72.69,0
+06161,UNIQUE,0,Hartford,Wethersfield,Ct Dept Of Motor Vehicles,CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,0
+06167,UNIQUE,0,Hartford,,"A A R P Pharmacy, Hfd, Htfd",CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,0
+06176,UNIQUE,0,Hartford,,"Hfd, Htfd, Irs",CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,0
+06180,UNIQUE,0,Hartford,,"Bank Of America, Hfd, Htfd",CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,0
+06183,UNIQUE,0,Hartford,,"Hfd, Htfd, Travelers Ins",CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,0
+06199,PO BOX,0,Hartford,,"Hfd, Htfd",CT,Hartford County,America/New_York,860,NA,US,41.76,-72.68,0
+06226,STANDARD,0,Willimantic,,"Chestnut Hill, Conantville, Perkins Corner",CT,Windham County,America/New_York,"860, 959",NA,US,41.71,-72.21,12700
+06230,PO BOX,0,Abington,,,CT,Windham County,America/New_York,860,NA,US,41.85,-72.01,113
+06231,STANDARD,0,Amston,,,CT,Tolland County,America/New_York,"860, 959",NA,US,41.62,-72.37,3800
+06232,STANDARD,0,Andover,,,CT,Tolland County,America/New_York,"860, 959",NA,US,41.73,-72.36,2980
+06233,PO BOX,0,Ballouville,Killingly,,CT,Windham County,America/New_York,860,NA,US,41.87,-71.86,214
+06234,STANDARD,0,Brooklyn,,Bkln,CT,Windham County,America/New_York,"860, 959",NA,US,41.78,-71.95,7250
+06235,STANDARD,0,Chaplin,"Mansfield Center, Mansfield Ctr, North Windham",,CT,Windham County,America/New_York,"860, 959",NA,US,41.8,-72.11,1960
+06237,STANDARD,0,Columbia,,,CT,Tolland County,America/New_York,"860, 959",NA,US,41.7,-72.3,5150
+06238,STANDARD,0,Coventry,,,CT,Tolland County,America/New_York,"860, 959",NA,US,41.78,-72.3,11510
+06239,STANDARD,0,Danielson,Killingly,"East Brooklyn, South Killingly",CT,Windham County,America/New_York,"401, 860, 959",NA,US,41.8,-71.88,9280
+06241,STANDARD,0,Dayville,Killingly,Killingly Center,CT,Windham County,America/New_York,"401, 860, 959",NA,US,41.85,-71.84,5960
+06242,STANDARD,0,Eastford,,,CT,Windham County,America/New_York,"860, 959",NA,US,41.9,-72.08,1360
+06243,STANDARD,0,East Killingly,"E Killingly, Killingly",,CT,Windham County,America/New_York,"401, 860, 959",NA,US,41.84,-71.81,230
+06244,PO BOX,0,East Woodstock,E Woodstock,,CT,Windham County,America/New_York,860,NA,US,41.98,-71.97,271
+06245,PO BOX,0,Fabyan,,,CT,Windham County,America/New_York,860,NA,US,42.01,-71.94,0
+06246,PO BOX,0,Grosvenor Dale,Grosvenor Dl,,CT,Windham County,America/New_York,860,NA,US,41.96,-71.89,220
+06247,STANDARD,0,Hampton,Scotland,,CT,Windham County,America/New_York,"860, 959",NA,US,41.78,-72.05,2190
+06248,STANDARD,0,Hebron,,,CT,Tolland County,America/New_York,"860, 959",NA,US,41.65,-72.36,5190
+06249,STANDARD,0,Lebanon,,Exeter,CT,New London County,America/New_York,"860, 959",NA,US,41.66,-72.24,6690
+06250,STANDARD,0,Mansfield Center,Mansfield Ctr,"Mansfield, Mansfield Hollow, West Ashford",CT,Tolland County,America/New_York,"860, 959",NA,US,41.77,-72.19,4350
+06251,PO BOX,0,Mansfield Depot,Mansfield Dpt,Merrow,CT,Tolland County,America/New_York,860,NA,US,41.77,-72.2,74
+06254,STANDARD,0,North Franklin,N Franklin,"Franklin, Franklin Hill",CT,New London County,America/New_York,"860, 959",NA,US,41.61,-72.14,1860
+06255,STANDARD,0,North Grosvenordale,N Grosvenordl,North Grosvendale,CT,Windham County,America/New_York,"508, 774, 860, 959",NA,US,41.98,-71.9,3760
+06256,STANDARD,0,North Windham,,South Chaplin,CT,Windham County,America/New_York,"860, 959",NA,US,41.73,-72.16,1860
+06258,PO BOX,0,Pomfret,,,CT,Windham County,America/New_York,"860, 959",NA,US,41.89,-71.96,503
+06259,STANDARD,0,Pomfret Center,Pomfret Ctr,"Elliot, Pomfret Landing, Ponfret Center",CT,Windham County,America/New_York,"860, 959",NA,US,41.86,-71.99,3500
+06260,STANDARD,0,Putnam,,"East Putnam, Laurel Hill, Putman, Putnam Heights, Putnm, Rhodesville, Sawyer District",CT,Windham County,America/New_York,"401, 860, 959",NA,US,41.91,-71.9,7690
+06262,STANDARD,0,Quinebaug,,,CT,Windham County,America/New_York,"508, 774, 860, 959",NA,US,42.02,-71.95,490
+06263,PO BOX,0,Rogers,Killingly,,CT,Windham County,America/New_York,"860, 959",NA,US,41.84,-71.9,451
+06264,STANDARD,0,Scotland,,,CT,Windham County,America/New_York,"860, 959",NA,US,41.7,-72.1,430
+06265,STANDARD,0,South Willington,S Willington,,CT,Tolland County,America/New_York,860,NA,US,41.89,-72.26,0
+06266,STANDARD,0,South Windham,,,CT,Windham County,America/New_York,"860, 959",NA,US,41.67,-72.17,490
+06267,PO BOX,0,South Woodstock,S Woodstock,,CT,Windham County,America/New_York,860,NA,US,41.92,-71.95,258
+06268,STANDARD,0,Storrs Mansfield,"Storrs, Storrs Manfld","Gurleyville, Mansfield",CT,Tolland County,America/New_York,"860, 959",NA,US,41.8,-72.25,5460
+06269,UNIQUE,0,Storrs Mansfield,"Storrs, Storrs Manfld",University Of Ct,CT,Tolland County,America/New_York,"860, 959",NA,US,41.81,-72.25,337
+06277,STANDARD,0,Thompson,,"East Thompson, Mechanicsville",CT,Windham County,America/New_York,"401, 508, 774, 860, 959",NA,US,41.95,-71.86,3670
+06278,STANDARD,0,Ashford,Warrenville,,CT,Windham County,America/New_York,"860, 959",NA,US,41.9,-72.17,3920
+06279,STANDARD,0,Willington,,"East Willington, W Willington",CT,Tolland County,America/New_York,"860, 959",NA,US,41.86,-72.27,4780
+06280,STANDARD,0,Windham,,,CT,Windham County,America/New_York,"860, 959",NA,US,41.7,-72.16,2750
+06281,STANDARD,0,Woodstock,,,CT,Windham County,America/New_York,"508, 774, 860, 959",NA,US,41.95,-71.98,6530
+06282,STANDARD,0,Woodstock Valley,Woodstock Vly,,CT,Windham County,America/New_York,"860, 959",NA,US,41.94,-72.08,1140
+06320,STANDARD,0,New London,,"Ft Trumbull, United States Coast Guard, Us Coast Guard Acad",CT,New London County,America/New_York,"860, 959",NA,US,41.35,-72.1,19970
+06330,STANDARD,0,Baltic,,Sprague,CT,New London County,America/New_York,"860, 959",NA,US,41.64,-72.07,2550
+06331,STANDARD,0,Canterbury,,South Canterbury,CT,Windham County,America/New_York,"860, 959",NA,US,41.7,-72,4900
+06332,PO BOX,0,Central Village,Central Vlg,,CT,Windham County,America/New_York,"860, 959",NA,US,41.73,-71.9,943
+06333,STANDARD,0,East Lyme,,,CT,New London County,America/New_York,"860, 959",NA,US,41.38,-72.24,7490
+06334,STANDARD,0,Bozrah,,Fitchville,CT,New London County,America/New_York,"860, 959",NA,US,41.54,-72.17,2230
+06335,STANDARD,0,Gales Ferry,,,CT,New London County,America/New_York,"860, 959",NA,US,41.43,-72.06,6450
+06336,STANDARD,0,Gilman,,,CT,New London County,America/New_York,"860, 959",NA,US,41.58,-72.2,96
+06338,PO BOX,0,Mashantucket,Ledyard,,CT,New London County,America/New_York,"860, 959",NA,US,41.46,-71.97,200
+06339,STANDARD,0,Ledyard,Gales Ferry,,CT,New London County,America/New_York,"860, 959",NA,US,41.44,-71.99,8010
+06340,STANDARD,0,Groton,,"Borough, Center Groton, Groton Long Point, Jupiter Point, Noank, Poquonock Bridge",CT,New London County,America/New_York,"860, 959",NA,US,41.32,-72.07,23550
+06349,PO BOX,0,Groton,,"Naval Submarine Base, Navsub Base, Sub Base New London, Submarine Base",CT,New London County,America/New_York,860,NA,US,41.32,-72.07,423
+06350,PO BOX,0,Hanover,,,CT,New London County,America/New_York,"860, 959",NA,US,41.65,-72.07,283
+06351,STANDARD,0,Jewett City,"Griswold, Lisbon","Hopeville, Preston",CT,New London County,America/New_York,"860, 959",NA,US,41.6,-71.98,14470
+06353,STANDARD,0,Montville,,,CT,New London County,America/New_York,"860, 959",NA,US,41.46,-72.14,280
+06354,STANDARD,0,Moosup,,,CT,Windham County,America/New_York,"401, 860, 959",NA,US,41.71,-71.87,4880
+06355,STANDARD,0,Mystic,,Masons Island,CT,New London County,America/New_York,"860, 959",NA,US,41.35,-71.97,11510
+06357,STANDARD,0,Niantic,,,CT,New London County,America/New_York,"860, 959",NA,US,41.32,-72.22,9890
+06359,STANDARD,0,North Stonington,N Stonington,,CT,New London County,America/New_York,"401, 860, 959",NA,US,41.44,-71.89,5000
+06360,STANDARD,0,Norwich,,"Norwichtown, Occum, Poquetanuck",CT,New London County,America/New_York,"860, 959",NA,US,41.55,-72.08,30450
+06365,STANDARD,0,Preston,Norwich,,CT,New London County,America/New_York,"860, 959",NA,US,41.55,-71.99,4460
+06370,STANDARD,0,Oakdale,,Chesterfield,CT,New London County,America/New_York,"860, 959",NA,US,41.46,-72.18,6830
+06371,STANDARD,0,Old Lyme,Lyme,North Lyme,CT,New London County,America/New_York,"860, 959",NA,US,41.31,-72.34,9260
+06372,PO BOX,0,Old Mystic,,,CT,New London County,America/New_York,860,NA,US,41.36,-71.98,338
+06373,PO BOX,0,Oneco,,,CT,Windham County,America/New_York,"401, 860, 959",NA,US,41.69,-71.81,574
+06374,STANDARD,0,Plainfield,,,CT,Windham County,America/New_York,"860, 959",NA,US,41.67,-71.92,6780
+06375,STANDARD,0,Quaker Hill,,,CT,New London County,America/New_York,"860, 959",NA,US,41.4,-72.12,3440
+06376,PO BOX,0,South Lyme,,Point O Woods,CT,New London County,America/New_York,"860, 959",NA,US,41.29,-72.25,182
+06377,STANDARD,0,Sterling,,North Sterling,CT,Windham County,America/New_York,"401, 860, 959",NA,US,41.7,-71.83,2530
+06378,STANDARD,0,Stonington,,"Lords Point, Shawondassee",CT,New London County,America/New_York,"401, 860, 959",NA,US,41.33,-71.9,5030
+06379,STANDARD,0,Pawcatuck,,,CT,New London County,America/New_York,"401, 860, 959",NA,US,41.37,-71.85,7990
+06380,STANDARD,0,Taftville,,,CT,New London County,America/New_York,"860, 959",NA,US,41.56,-72.05,2620
+06382,STANDARD,0,Uncasville,,,CT,New London County,America/New_York,"860, 959",NA,US,41.45,-72.12,8820
+06383,PO BOX,0,Versailles,,,CT,New London County,America/New_York,860,NA,US,41.58,-71.94,195
+06384,STANDARD,0,Voluntown,Glasgo,,CT,New London County,America/New_York,"401, 860, 959",NA,US,41.59,-71.85,2550
+06385,STANDARD,0,Waterford,,"Jordan Village, Millstone",CT,New London County,America/New_York,"860, 959",NA,US,41.34,-72.14,14750
+06386,UNIQUE,1,Waterford,,"Bureau Business Practice, Bureau Of Business Pr",CT,New London County,America/New_York,860,NA,US,41.33,-72.13,0
+06387,PO BOX,0,Wauregan,,West Wauregan,CT,Windham County,America/New_York,"860, 959",NA,US,41.74,-71.91,714
+06388,PO BOX,0,West Mystic,Mystic,,CT,New London County,America/New_York,860,NA,US,41.35,-71.98,125
+06389,STANDARD,0,Yantic,,,CT,New London County,America/New_York,"860, 959",NA,US,41.56,-72.12,190
+06401,STANDARD,0,Ansonia,,,CT,New Haven County,America/New_York,"203, 475",NA,US,41.34,-73.06,16640
+06403,STANDARD,0,Beacon Falls,,,CT,New Haven County,America/New_York,"203, 475",NA,US,41.44,-73.04,5740
+06404,PO BOX,0,Botsford,,,CT,Fairfield County,America/New_York,203,NA,US,41.39,-73.31,151
+06405,STANDARD,0,Branford,,,CT,New Haven County,America/New_York,"203, 475",NA,US,41.28,-72.81,25210
+06408,UNIQUE,0,Cheshire,,Macys By Mail,CT,New Haven County,America/New_York,203,NA,US,41.5,-72.9,0
+06409,STANDARD,0,Centerbrook,,,CT,Middlesex County,America/New_York,"860, 959",NA,US,41.35,-72.42,630
+06410,STANDARD,0,Cheshire,,,CT,New Haven County,America/New_York,"203, 475, 860, 959",NA,US,41.5,-72.9,26620
+06411,UNIQUE,0,Cheshire,,Bloomingdales By Mail Ltd,CT,New Haven County,America/New_York,203,NA,US,41.5,-72.9,0
+06412,STANDARD,0,Chester,,,CT,Middlesex County,America/New_York,"860, 959",NA,US,41.4,-72.45,3410
+06413,STANDARD,0,Clinton,,,CT,Middlesex County,America/New_York,"203, 475, 860, 959",NA,US,41.27,-72.53,12100
+06414,PO BOX,0,Cobalt,,,CT,Middlesex County,America/New_York,"860, 959",NA,US,41.58,-72.55,406
+06415,STANDARD,0,Colchester,,,CT,New London County,America/New_York,"860, 959",NA,US,41.57,-72.33,15340
+06416,STANDARD,0,Cromwell,,,CT,Middlesex County,America/New_York,"860, 959",NA,US,41.6,-72.63,13780
+06417,STANDARD,0,Deep River,,,CT,Middlesex County,America/New_York,"860, 959",NA,US,41.39,-72.43,4010
+06418,STANDARD,0,Derby,,,CT,New Haven County,America/New_York,"203, 475",NA,US,41.32,-73.08,10760
+06419,STANDARD,0,Killingworth,Deep River,,CT,Middlesex County,America/New_York,"203, 475, 860, 959",NA,US,41.35,-72.56,6040
+06420,STANDARD,0,Salem,Colchester,,CT,New London County,America/New_York,"860, 959",NA,US,41.48,-72.27,4150
+06422,STANDARD,0,Durham,,,CT,Middlesex County,America/New_York,"203, 475, 860, 959",NA,US,41.47,-72.68,6940
+06423,STANDARD,0,East Haddam,,,CT,Middlesex County,America/New_York,"860, 959",NA,US,41.45,-72.46,4650
+06424,STANDARD,0,East Hampton,Haddam Neck,,CT,Middlesex County,America/New_York,"860, 959",NA,US,41.57,-72.49,11940
+06426,STANDARD,0,Essex,,,CT,Middlesex County,America/New_York,"860, 959",NA,US,41.35,-72.39,3140
+06437,STANDARD,0,Guilford,,,CT,New Haven County,America/New_York,"203, 475, 860, 959",NA,US,41.28,-72.67,21210
+06438,STANDARD,0,Haddam,,,CT,Middlesex County,America/New_York,"860, 959",NA,US,41.45,-72.5,2450
+06439,PO BOX,0,Hadlyme,,,CT,New London County,America/New_York,"860, 959",NA,US,41.42,-72.4,344
+06440,PO BOX,0,Hawleyville,,,CT,Fairfield County,America/New_York,203,NA,US,41.43,-73.35,97
+06441,STANDARD,0,Higganum,,,CT,Middlesex County,America/New_York,"860, 959",NA,US,41.49,-72.55,5240
+06442,STANDARD,0,Ivoryton,,,CT,Middlesex County,America/New_York,"860, 959",NA,US,41.34,-72.43,2410
+06443,STANDARD,0,Madison,,,CT,New Haven County,America/New_York,"203, 475, 860, 959",NA,US,41.27,-72.59,17420
+06444,PO BOX,0,Marion,,,CT,Hartford County,America/New_York,"203, 475, 860, 959",NA,US,41.56,-72.92,759
+06447,STANDARD,0,Marlborough,,Marlboro,CT,Hartford County,America/New_York,"860, 959",NA,US,41.63,-72.45,5920
+06450,STANDARD,0,Meriden,,,CT,New Haven County,America/New_York,"203, 475, 860, 959",NA,US,41.53,-72.79,30940
+06451,STANDARD,0,Meriden,,,CT,New Haven County,America/New_York,"203, 475, 860, 959",NA,US,41.54,-72.82,21600
+06454,UNIQUE,1,Meriden,Travlers Insurance,,CT,New Haven County,America/New_York,203,NA,US,41.54,-72.8,0
+06455,STANDARD,0,Middlefield,,,CT,Middlesex County,America/New_York,"203, 475, 860, 959",NA,US,41.5,-72.71,2910
+06456,PO BOX,0,Middle Haddam,,,CT,Middlesex County,America/New_York,"860, 959",NA,US,41.54,-72.55,437
+06457,STANDARD,0,Middletown,,,CT,Middlesex County,America/New_York,"203, 475, 860, 959",NA,US,41.54,-72.65,37300
+06459,UNIQUE,0,Middletown,,Wesleyan,CT,Middlesex County,America/New_York,"860, 959",NA,US,41.55,-72.66,195
+06460,STANDARD,0,Milford,,,CT,New Haven County,America/New_York,"203, 475",NA,US,41.22,-73.06,33780
+06461,STANDARD,0,Milford,,,CT,New Haven County,America/New_York,"203, 475",NA,US,41.23,-73.08,14230
+06467,PO BOX,0,Milldale,,,CT,Hartford County,America/New_York,"203, 475, 860, 959",NA,US,41.57,-72.9,477
+06468,STANDARD,0,Monroe,,"Stepney, Upper Stepney",CT,Fairfield County,America/New_York,"203, 475",NA,US,41.36,-73.2,19130
+06469,STANDARD,0,Moodus,,,CT,Middlesex County,America/New_York,"860, 959",NA,US,41.5,-72.45,2980
+06470,STANDARD,0,Newtown,,,CT,Fairfield County,America/New_York,"203, 475, 860, 959",NA,US,41.41,-73.31,15860
+06471,STANDARD,0,North Branford,N Branford,,CT,New Haven County,America/New_York,"203, 475",NA,US,41.33,-72.77,6660
+06472,STANDARD,0,Northford,,,CT,New Haven County,America/New_York,"203, 475, 860, 959",NA,US,41.38,-72.77,6230
+06473,STANDARD,0,North Haven,,No Haven,CT,New Haven County,America/New_York,"203, 475",NA,US,41.38,-72.85,23730
+06474,PO BOX,0,North Westchester,N Westchester,,CT,New London County,America/New_York,860,NA,US,41.56,-72.34,0
+06475,STANDARD,0,Old Saybrook,,Fenwick,CT,Middlesex County,America/New_York,"860, 959",NA,US,41.29,-72.36,9760
+06477,STANDARD,0,Orange,,,CT,New Haven County,America/New_York,"203, 475",NA,US,41.27,-73.02,14200
+06478,STANDARD,0,Oxford,Seymour,,CT,New Haven County,America/New_York,"203, 475",NA,US,41.42,-73.11,13000
+06479,STANDARD,0,Plantsville,,,CT,Hartford County,America/New_York,"203, 475, 860, 959",NA,US,41.57,-72.91,9210
+06480,STANDARD,0,Portland,,,CT,Middlesex County,America/New_York,"860, 959",NA,US,41.58,-72.62,8860
+06481,STANDARD,0,Rockfall,,,CT,Middlesex County,America/New_York,"860, 959",NA,US,41.53,-72.69,1060
+06482,STANDARD,0,Sandy Hook,,,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.4,-73.24,10500
+06483,STANDARD,0,Seymour,,,CT,New Haven County,America/New_York,"203, 475",NA,US,41.4,-73.06,15260
+06484,STANDARD,0,Shelton,Huntington,,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.3,-73.13,38940
+06487,PO BOX,0,South Britain,,,CT,New Haven County,America/New_York,203,NA,US,41.47,-73.23,59
+06488,STANDARD,0,Southbury,,,CT,New Haven County,America/New_York,"203, 475, 860, 959",NA,US,41.48,-73.22,18070
+06489,STANDARD,0,Southington,,,CT,Hartford County,America/New_York,"203, 475, 860, 959",NA,US,41.6,-72.88,31570
+06491,PO BOX,0,Stevenson,,,CT,Fairfield County,America/New_York,203,NA,US,41.33,-73.23,88
+06492,STANDARD,0,Wallingford,Yalesville,,CT,New Haven County,America/New_York,"203, 475, 860, 959",NA,US,41.44,-72.81,40270
+06493,UNIQUE,0,Wallingford,,"Ct Gen Med Claims Office, Publishers Clearing House",CT,New Haven County,America/New_York,203,NA,US,41.44,-72.81,0
+06494,UNIQUE,0,Wallingford,,Fosdick Corp,CT,New Haven County,America/New_York,203,NA,US,41.44,-72.81,0
+06495,UNIQUE,0,Wallingford,,International Masters Pub,CT,New Haven County,America/New_York,203,NA,US,41.46,-72.8,0
+06497,STANDARD,1,Stratford,,,CT,Fairfield County,America/New_York,203,NA,US,41.19,-73.12,71
+06498,STANDARD,0,Westbrook,,,CT,Middlesex County,America/New_York,"860, 959",NA,US,41.28,-72.45,5850
+06501,PO BOX,0,New Haven,,N Haven,CT,New Haven County,America/New_York,203,NA,US,41.31,-72.92,65
+06502,PO BOX,0,New Haven,,N Haven,CT,New Haven County,America/New_York,203,NA,US,41.31,-72.92,123
+06503,PO BOX,0,New Haven,,N Haven,CT,New Haven County,America/New_York,203,NA,US,41.31,-72.92,68
+06504,PO BOX,0,New Haven,,N Haven,CT,New Haven County,America/New_York,203,NA,US,41.31,-72.92,69
+06505,PO BOX,0,New Haven,,N Haven,CT,New Haven County,America/New_York,203,NA,US,41.31,-72.92,61
+06506,PO BOX,0,New Haven,,N Haven,CT,New Haven County,America/New_York,203,NA,US,41.31,-72.92,26
+06507,PO BOX,0,New Haven,,N Haven,CT,New Haven County,America/New_York,203,NA,US,41.31,-72.92,0
+06508,PO BOX,0,New Haven,,N Haven,CT,New Haven County,America/New_York,203,NA,US,41.31,-72.92,0
+06509,PO BOX,0,New Haven,,N Haven,CT,New Haven County,America/New_York,203,NA,US,41.31,-72.92,23
+06510,STANDARD,0,New Haven,,N Haven,CT,New Haven County,America/New_York,"203, 475",NA,US,41.31,-72.93,2100
+06511,STANDARD,0,New Haven,Hamden,,CT,New Haven County,America/New_York,"203, 475",NA,US,41.31,-72.92,34410
+06512,STANDARD,0,East Haven,New Haven,N Haven,CT,New Haven County,America/New_York,"203, 475",NA,US,41.29,-72.86,25710
+06513,STANDARD,0,New Haven,East Haven,"E Haven, Fair Haven, N Haven",CT,New Haven County,America/New_York,"203, 475",NA,US,41.32,-72.87,29400
+06514,STANDARD,0,Hamden,New Haven,N Haven,CT,New Haven County,America/New_York,"203, 475",NA,US,41.38,-72.94,22630
+06515,STANDARD,0,New Haven,,"N Haven, Westville",CT,New Haven County,America/New_York,"203, 475",NA,US,41.33,-72.97,12530
+06516,STANDARD,0,West Haven,W Haven,N Haven,CT,New Haven County,America/New_York,"203, 475",NA,US,41.27,-72.96,44540
+06517,STANDARD,0,Hamden,"New Haven, Whitneyville",,CT,New Haven County,America/New_York,"203, 475",NA,US,41.35,-72.91,13290
+06518,STANDARD,0,Hamden,New Haven,"Centerville Mount Carmel, Mount Carmel, N Haven",CT,New Haven County,America/New_York,"203, 475",NA,US,41.43,-72.91,12860
+06519,STANDARD,0,New Haven,,N Haven,CT,New Haven County,America/New_York,"203, 475",NA,US,41.29,-72.93,11610
+06520,PO BOX,0,New Haven,,N Haven,CT,New Haven County,America/New_York,203,NA,US,41.31,-72.92,552
+06521,PO BOX,0,New Haven,,N Haven,CT,New Haven County,America/New_York,203,NA,US,41.31,-72.92,0
+06524,STANDARD,0,Bethany,New Haven,,CT,New Haven County,America/New_York,"203, 475",NA,US,41.42,-72.99,5260
+06525,STANDARD,0,Woodbridge,New Haven,N Haven,CT,New Haven County,America/New_York,"203, 475",NA,US,41.36,-73,8950
+06530,PO BOX,0,New Haven,,N Haven,CT,New Haven County,America/New_York,203,NA,US,41.31,-72.92,101
+06531,PO BOX,0,New Haven,,N Haven,CT,New Haven County,America/New_York,203,NA,US,41.31,-72.92,99
+06532,PO BOX,0,New Haven,,N Haven,CT,New Haven County,America/New_York,203,NA,US,41.31,-72.92,136
+06533,PO BOX,0,New Haven,,N Haven,CT,New Haven County,America/New_York,203,NA,US,41.31,-72.92,64
+06534,PO BOX,0,New Haven,,N Haven,CT,New Haven County,America/New_York,203,NA,US,41.31,-72.92,23
+06535,PO BOX,0,New Haven,,N Haven,CT,New Haven County,America/New_York,203,NA,US,41.31,-72.92,0
+06536,PO BOX,0,New Haven,,N Haven,CT,New Haven County,America/New_York,203,NA,US,41.31,-72.92,20
+06537,UNIQUE,0,New Haven,,"Advertising Distr Co, N Haven",CT,New Haven County,America/New_York,203,NA,US,41.31,-72.92,0
+06538,UNIQUE,0,New Haven,,"Advertising Distr Co, N Haven",CT,New Haven County,America/New_York,203,NA,US,41.31,-72.92,0
+06540,UNIQUE,0,New Haven,,Conn Bank & Trust Co,CT,New Haven County,America/New_York,203,NA,US,41.31,-72.92,0
+06601,PO BOX,0,Bridgeport,,,CT,Fairfield County,America/New_York,203,NA,US,41.18,-73.19,861
+06602,PO BOX,0,Bridgeport,,,CT,Fairfield County,America/New_York,203,NA,US,41.18,-73.19,0
+06604,STANDARD,0,Bridgeport,,,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.18,-73.19,20270
+06605,STANDARD,0,Bridgeport,,,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.16,-73.22,18240
+06606,STANDARD,0,Bridgeport,,,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.21,-73.21,39120
+06607,STANDARD,0,Bridgeport,,,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.17,-73.17,6640
+06608,STANDARD,0,Bridgeport,,,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.19,-73.18,10840
+06610,STANDARD,0,Bridgeport,,,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.21,-73.16,18810
+06611,STANDARD,0,Trumbull,,,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.25,-73.2,36900
+06612,STANDARD,0,Easton,,,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.24,-73.31,7390
+06614,STANDARD,0,Stratford,,,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.2,-73.13,32100
+06615,STANDARD,0,Stratford,,,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.17,-73.13,17000
+06650,STANDARD,1,Bridgeport,,Stratmar Fulfillment Corp,CT,Fairfield County,America/New_York,203,NA,US,41.18,-73.19,0
+06673,UNIQUE,0,Bridgeport,,Promotion Marketing Ser Inc,CT,Fairfield County,America/New_York,203,NA,US,41.18,-73.19,0
+06699,UNIQUE,0,Bridgeport,,Controlled Distribution,CT,Fairfield County,America/New_York,203,NA,US,41.18,-73.19,0
+06701,STANDARD,0,Waterbury,,"Us Postal Service, Wtby",CT,New Haven County,America/New_York,203,NA,US,41.55,-73.03,31
+06702,STANDARD,0,Waterbury,,Wtby,CT,New Haven County,America/New_York,"203, 475",NA,US,41.56,-73.05,1770
+06703,PO BOX,0,Waterbury,,,CT,New Haven County,America/New_York,203,NA,US,41.55,-73.03,135
+06704,STANDARD,0,Waterbury,,"Plaza, Wtby",CT,New Haven County,America/New_York,"203, 475, 860, 959",NA,US,41.59,-73.04,21660
+06705,STANDARD,0,Waterbury,Wolcott,"East End, Wtby",CT,New Haven County,America/New_York,"203, 475",NA,US,41.55,-72.99,22210
+06706,STANDARD,0,Waterbury,,Wtby,CT,New Haven County,America/New_York,"203, 475",NA,US,41.55,-73.03,11640
+06708,STANDARD,0,Waterbury,,Wtby,CT,New Haven County,America/New_York,"203, 475, 860, 959",NA,US,41.55,-73.07,25630
+06710,STANDARD,0,Waterbury,,Wtby,CT,New Haven County,America/New_York,"203, 475",NA,US,41.57,-73.05,8600
+06712,STANDARD,0,Prospect,Waterbury,,CT,New Haven County,America/New_York,"203, 475",NA,US,41.49,-72.97,9240
+06716,STANDARD,0,Wolcott,Waterbury,,CT,New Haven County,America/New_York,"203, 475, 860, 959",NA,US,41.61,-72.98,15150
+06720,PO BOX,0,Waterbury,,Wtby,CT,New Haven County,America/New_York,203,NA,US,41.55,-73.03,320
+06721,PO BOX,0,Waterbury,,Wtby,CT,New Haven County,America/New_York,203,NA,US,41.55,-73.03,278
+06722,PO BOX,0,Waterbury,,Wtby,CT,New Haven County,America/New_York,203,NA,US,41.55,-73.03,182
+06723,PO BOX,0,Waterbury,,Wtby,CT,New Haven County,America/New_York,203,NA,US,41.55,-73.03,113
+06724,PO BOX,0,Waterbury,,Wtby,CT,New Haven County,America/New_York,203,NA,US,41.55,-73.03,228
+06725,PO BOX,0,Waterbury,,Wtby,CT,New Haven County,America/New_York,203,NA,US,41.55,-73.03,0
+06726,PO BOX,0,Waterbury,,Wtby,CT,New Haven County,America/New_York,203,NA,US,41.55,-73.03,0
+06749,UNIQUE,0,Waterbury,,Uniroyal Inc,CT,New Haven County,America/New_York,203,NA,US,41.55,-73.03,0
+06750,STANDARD,0,Bantam,,,CT,Litchfield County,America/New_York,"860, 959",NA,US,41.72,-73.24,1100
+06751,STANDARD,0,Bethlehem,,,CT,Litchfield County,America/New_York,"203, 475, 860, 959",NA,US,41.63,-73.21,3060
+06752,STANDARD,0,Bridgewater,,,CT,Litchfield County,America/New_York,"203, 475, 860, 959",NA,US,41.52,-73.36,1520
+06753,PO BOX,0,Cornwall,,,CT,Litchfield County,America/New_York,"860, 959",NA,US,41.84,-73.33,168
+06754,STANDARD,0,Cornwall Bridge,"Cornwall Brg, Warren",,CT,Litchfield County,America/New_York,"860, 959",NA,US,41.81,-73.37,1390
+06755,STANDARD,0,Gaylordsville,,,CT,Litchfield County,America/New_York,"860, 959",NA,US,41.64,-73.48,1080
+06756,STANDARD,0,Goshen,,,CT,Litchfield County,America/New_York,"860, 959",NA,US,41.85,-73.23,2610
+06757,STANDARD,0,Kent,,,CT,Litchfield County,America/New_York,"845, 860, 959",NA,US,41.72,-73.47,1900
+06758,STANDARD,0,Lakeside,,,CT,Litchfield County,America/New_York,"203, 475, 860, 959",NA,US,41.68,-73.23,180
+06759,STANDARD,0,Litchfield,,,CT,Litchfield County,America/New_York,"860, 959",NA,US,41.74,-73.19,5080
+06762,STANDARD,0,Middlebury,,,CT,New Haven County,America/New_York,"203, 475, 860, 959",NA,US,41.52,-73.12,7740
+06763,STANDARD,0,Morris,,,CT,Litchfield County,America/New_York,"203, 475, 860, 959",NA,US,41.68,-73.17,1780
+06770,STANDARD,0,Naugatuck,,Union City,CT,New Haven County,America/New_York,"203, 475",NA,US,41.48,-73.05,27820
+06776,STANDARD,0,New Milford,,Northville,CT,Litchfield County,America/New_York,"203, 475, 860, 959",NA,US,41.58,-73.4,24550
+06777,STANDARD,0,New Preston Marble Dale,"New Preston, Warren, Washington Depot, Washington Dt","Marble Dale, New Preston Marbledale, New Preston-Marble Dale, Washington",CT,Litchfield County,America/New_York,"860, 959",NA,US,41.69,-73.34,1390
+06778,STANDARD,0,Northfield,Thomaston,,CT,Litchfield County,America/New_York,"860, 959",NA,US,41.71,-73.11,1160
+06779,STANDARD,0,Oakville,Watertown,,CT,Litchfield County,America/New_York,"203, 475, 860, 959",NA,US,41.59,-73.08,7020
+06781,PO BOX,0,Pequabuck,,,CT,Litchfield County,America/New_York,"860, 959",NA,US,41.67,-73,150
+06782,STANDARD,0,Plymouth,,,CT,Litchfield County,America/New_York,"203, 475, 860, 959",NA,US,41.65,-73.04,2050
+06783,STANDARD,0,Roxbury,,,CT,Litchfield County,America/New_York,"203, 475, 860, 959",NA,US,41.55,-73.3,1890
+06784,STANDARD,0,Sherman,,,CT,Fairfield County,America/New_York,"203, 475, 845, 860, 959",NA,US,41.58,-73.5,3280
+06785,STANDARD,0,South Kent,,,CT,Litchfield County,America/New_York,"860, 959",NA,US,41.69,-73.46,610
+06786,STANDARD,0,Terryville,,,CT,Litchfield County,America/New_York,"203, 475, 860, 959",NA,US,41.67,-73,8630
+06787,STANDARD,0,Thomaston,,,CT,Litchfield County,America/New_York,"203, 475, 860, 959",NA,US,41.67,-73.07,6990
+06790,STANDARD,0,Torrington,,,CT,Litchfield County,America/New_York,"860, 959",NA,US,41.83,-73.12,30490
+06791,STANDARD,0,Harwinton,Torrington,,CT,Litchfield County,America/New_York,"860, 959",NA,US,41.75,-73.05,5380
+06792,UNIQUE,0,Torrington,Harwinton,Mbi Inc,CT,Litchfield County,America/New_York,"860, 959",NA,US,41.77,-73.06,0
+06793,STANDARD,0,Washington,"Washington Depot, Washington Dt",Washington Green,CT,Litchfield County,America/New_York,"203, 475, 860, 959",NA,US,41.63,-73.28,920
+06794,STANDARD,0,Washington Depot,Washington Dt,Washington,CT,Litchfield County,America/New_York,"860, 959",NA,US,41.65,-73.32,1040
+06795,STANDARD,0,Watertown,,Oakville,CT,Litchfield County,America/New_York,"203, 475, 860, 959",NA,US,41.61,-73.12,13110
+06796,STANDARD,0,West Cornwall,,,CT,Litchfield County,America/New_York,"860, 959",NA,US,41.87,-73.33,760
+06798,STANDARD,0,Woodbury,,,CT,Litchfield County,America/New_York,"203, 475, 860, 959",NA,US,41.56,-73.2,8880
+06801,STANDARD,0,Bethel,,,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.37,-73.41,19220
+06804,STANDARD,0,Brookfield,Brookfld Ctr,Brookfield Center,CT,Fairfield County,America/New_York,"203, 475, 860, 959",NA,US,41.46,-73.39,16990
+06807,STANDARD,0,Cos Cob,,,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.06,-73.59,7250
+06810,STANDARD,0,Danbury,,,CT,Fairfield County,America/New_York,"203, 475, 845",NA,US,41.4,-73.47,46200
+06811,STANDARD,0,Danbury,,,CT,Fairfield County,America/New_York,"203, 475, 845",NA,US,41.42,-73.48,27030
+06812,STANDARD,0,New Fairfield,,,CT,Fairfield County,America/New_York,"203, 475, 845, 860, 959",NA,US,41.48,-73.48,13190
+06813,PO BOX,0,Danbury,,,CT,Fairfield County,America/New_York,203,NA,US,41.4,-73.47,1183
+06814,UNIQUE,1,Danbury,,Shared Zip For Brm,CT,Fairfield County,America/New_York,203,NA,US,41.4,-73.47,0
+06816,UNIQUE,1,Danbury,,Grolier Entrprz Inc,CT,Fairfield County,America/New_York,203,NA,US,41.4,-73.47,0
+06817,UNIQUE,1,Danbury,,Union Carbide Corp,CT,Fairfield County,America/New_York,203,NA,US,41.4,-73.47,0
+06820,STANDARD,0,Darien,,"Noroton, Noroton Heights, Tokeneke",CT,Fairfield County,America/New_York,"203, 475",NA,US,41.05,-73.47,21970
+06824,STANDARD,0,Fairfield,,,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.13,-73.28,31050
+06825,STANDARD,0,Fairfield,,,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.2,-73.24,19690
+06828,STANDARD,0,Fairfield,,General Electric,CT,Fairfield County,America/New_York,203,NA,US,41.13,-73.28,0
+06829,PO BOX,0,Georgetown,,,CT,Fairfield County,America/New_York,203,NA,US,41.24,-73.43,284
+06830,STANDARD,0,Greenwich,,Belle Haven,CT,Fairfield County,America/New_York,"203, 475, 914",NA,US,41.06,-73.63,22170
+06831,STANDARD,0,Greenwich,,Glenville,CT,Fairfield County,America/New_York,"203, 475, 914",NA,US,41.09,-73.66,13640
+06832,UNIQUE,1,Greenwich,Brm,,CT,Fairfield County,America/New_York,203,NA,US,41.02,-73.62,0
+06836,PO BOX,0,Greenwich,,,CT,Fairfield County,America/New_York,203,NA,US,41.06,-73.63,288
+06838,PO BOX,0,Greens Farms,,,CT,Fairfield County,America/New_York,203,NA,US,41.12,-73.31,191
+06840,STANDARD,0,New Canaan,,,CT,Fairfield County,America/New_York,"203, 475, 914",NA,US,41.14,-73.49,20370
+06842,UNIQUE,1,New Canaan,,V I P Serv Inc,CT,Fairfield County,America/New_York,203,NA,US,41.14,-73.49,0
+06850,STANDARD,0,Norwalk,,,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.13,-73.45,19080
+06851,STANDARD,0,Norwalk,,,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.14,-73.4,25820
+06852,PO BOX,0,Norwalk,,,CT,Fairfield County,America/New_York,203,NA,US,41.09,-73.42,469
+06853,STANDARD,0,Norwalk,,Rowayton,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.07,-73.44,3650
+06854,STANDARD,0,Norwalk,,South Norwalk,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.09,-73.42,25560
+06855,STANDARD,0,Norwalk,,East Norwalk,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.08,-73.39,7280
+06856,PO BOX,0,Norwalk,,,CT,Fairfield County,America/New_York,203,NA,US,41.11,-73.42,420
+06857,UNIQUE,0,Norwalk,,Mbi Inc,CT,Fairfield County,America/New_York,203,NA,US,41.09,-73.42,0
+06858,UNIQUE,0,Norwalk,,Setan Industries,CT,Fairfield County,America/New_York,203,NA,US,41.09,-73.42,0
+06859,UNIQUE,1,Norwalk,,Perkin Elmer Corp,CT,Fairfield County,America/New_York,203,NA,US,41.09,-73.42,0
+06860,UNIQUE,0,Norwalk,,Shared Zip For Brm,CT,Fairfield County,America/New_York,203,NA,US,41.09,-73.42,0
+06870,STANDARD,0,Old Greenwich,,,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.03,-73.56,7350
+06875,PO BOX,0,Redding Center,Redding Ctr,,CT,Fairfield County,America/New_York,203,NA,US,41.3,-73.38,107
+06876,PO BOX,0,Redding Ridge,,,CT,Fairfield County,America/New_York,203,NA,US,41.3,-73.38,171
+06877,STANDARD,0,Ridgefield,,,CT,Fairfield County,America/New_York,"203, 475, 845, 914",NA,US,41.27,-73.49,24650
+06878,STANDARD,0,Riverside,,,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.03,-73.58,8280
+06879,UNIQUE,0,Ridgefield,,Promotion Systems Inc,CT,Fairfield County,America/New_York,203,NA,US,41.27,-73.49,0
+06880,STANDARD,0,Westport,,Saugatuck,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.12,-73.34,27460
+06881,PO BOX,0,Westport,,,CT,Fairfield County,America/New_York,203,NA,US,41.12,-73.34,222
+06883,STANDARD,0,Weston,,,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.22,-73.37,10090
+06888,UNIQUE,0,Westport,,Promotional Dev Inc,CT,Fairfield County,America/New_York,203,NA,US,41.12,-73.34,0
+06889,UNIQUE,0,Westport,,Websters Unified,CT,Fairfield County,America/New_York,203,NA,US,41.12,-73.34,0
+06890,STANDARD,0,Southport,,,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.14,-73.28,4380
+06896,STANDARD,0,Redding,West Redding,,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.3,-73.38,8330
+06897,STANDARD,0,Wilton,,,CT,Fairfield County,America/New_York,"203, 475, 914",NA,US,41.18,-73.42,18470
+06901,STANDARD,0,Stamford,,,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.05,-73.54,8160
+06902,STANDARD,0,Stamford,,,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.06,-73.54,60320
+06903,STANDARD,0,Stamford,,,CT,Fairfield County,America/New_York,"203, 475, 914",NA,US,41.14,-73.57,14190
+06904,PO BOX,0,Stamford,,,CT,Fairfield County,America/New_York,203,NA,US,41.09,-73.55,890
+06905,STANDARD,0,Stamford,Ridgeway,,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.09,-73.55,20180
+06906,STANDARD,0,Stamford,,Glenbrook,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.07,-73.52,9120
+06907,STANDARD,0,Stamford,,Springdale,CT,Fairfield County,America/New_York,"203, 475",NA,US,41.1,-73.52,8900
+06910,STANDARD,0,Stamford,,,CT,Fairfield County,America/New_York,203,NA,US,41.09,-73.55,0
+06911,PO BOX,0,Stamford,,,CT,Fairfield County,America/New_York,203,NA,US,41.09,-73.55,398
+06912,PO BOX,0,Stamford,,,CT,Fairfield County,America/New_York,203,NA,US,41.09,-73.55,0
+06913,UNIQUE,0,Stamford,,Shared Zip For Brm,CT,Fairfield County,America/New_York,203,NA,US,41.09,-73.55,0
+06914,UNIQUE,0,Stamford,,Shared Zip For Brm,CT,Fairfield County,America/New_York,203,NA,US,41.09,-73.55,0
+06920,UNIQUE,1,Stamford,,Conn National Bank,CT,Fairfield County,America/New_York,203,NA,US,41.09,-73.55,0
+06921,UNIQUE,1,Stamford,,Champion International,CT,Fairfield County,America/New_York,203,NA,US,41.09,-73.55,0
+06922,UNIQUE,1,Stamford,,Clairol Co,CT,Fairfield County,America/New_York,203,NA,US,41.09,-73.55,0
+06925,UNIQUE,1,Stamford,,Conn Bank & Trust,CT,Fairfield County,America/New_York,203,NA,US,41.09,-73.55,0
+06926,UNIQUE,0,Stamford,,Pitney Bowes Inc,CT,Fairfield County,America/New_York,203,NA,US,41.09,-73.55,0
+06927,UNIQUE,0,Stamford,,Gecc,CT,Fairfield County,America/New_York,203,NA,US,41.09,-73.55,0
+06928,UNIQUE,1,Stamford,,International Masters Pub,CT,Fairfield County,America/New_York,203,NA,US,41.09,-73.55,0

@@ -1,0 +1,733 @@
+zip,type,decommissioned,primary_city,acceptable_cities,unacceptable_cities,state,county,timezone,area_codes,world_region,country,latitude,longitude,irs_estimated_population
+07001,STANDARD,0,Avenel,,,NJ,Middlesex County,America/New_York,"732, 848, 908",NA,US,40.58,-74.27,13260
+07002,STANDARD,0,Bayonne,,"Bergen Point, Pamrapo",NJ,Hudson County,America/New_York,"201, 347, 551, 718, 862, 908, 917, 929, 973",NA,US,40.66,-74.11,61090
+07003,STANDARD,0,Bloomfield,,"Brookdale, Grove, North Center",NJ,Essex County,America/New_York,"862, 973",NA,US,40.81,-74.18,46810
+07004,STANDARD,0,Fairfield,,,NJ,Essex County,America/New_York,"862, 973",NA,US,40.88,-74.3,8350
+07005,STANDARD,0,Boonton,"Boonton Township, Boonton Twp","Lake Intervale, Lk Intervale, Lyonsville, Meriden, Powerville, Rockaway Valley, Taylortown",NJ,Morris County,America/New_York,"862, 973",NA,US,40.9,-74.4,15590
+07006,STANDARD,0,Caldwell,"N Caldwell, North Caldwell, W Caldwell, West Caldwell",,NJ,Essex County,America/New_York,"862, 973",NA,US,40.85,-74.28,24830
+07007,PO BOX,0,Caldwell,West Caldwell,,NJ,Essex County,America/New_York,862,NA,US,40.83,-74.27,134
+07008,STANDARD,0,Carteret,,West Carteret,NJ,Middlesex County,America/New_York,"347, 718, 732, 848, 908, 917, 929",NA,US,40.58,-74.22,22570
+07009,STANDARD,0,Cedar Grove,,Overbrook,NJ,Essex County,America/New_York,"862, 973",NA,US,40.85,-74.22,12990
+07010,STANDARD,0,Cliffside Park,Cliffside Pk,Cliff Park,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.82,-73.99,21550
+07011,STANDARD,0,Clifton,,Main Avenue Station,NJ,Passaic County,America/New_York,"201, 551, 862, 973",NA,US,40.88,-74.14,38530
+07012,STANDARD,0,Clifton,,Allwood,NJ,Passaic County,America/New_York,"862, 973",NA,US,40.85,-74.16,12660
+07013,STANDARD,0,Clifton,,,NJ,Passaic County,America/New_York,"862, 973",NA,US,40.86,-74.15,27120
+07014,STANDARD,0,Clifton,,Delawanna,NJ,Passaic County,America/New_York,"201, 551, 862, 973",NA,US,40.83,-74.14,5420
+07015,PO BOX,0,Clifton,,,NJ,Passaic County,America/New_York,862,NA,US,40.86,-74.15,914
+07016,STANDARD,0,Cranford,,,NJ,Union County,America/New_York,"732, 848, 862, 908, 973",NA,US,40.65,-74.3,23300
+07017,STANDARD,0,East Orange,,"Ampere, Doddtown",NJ,Essex County,America/New_York,"862, 973",NA,US,40.77,-74.21,30670
+07018,STANDARD,0,East Orange,,Va Hospital,NJ,Essex County,America/New_York,"862, 973",NA,US,40.76,-74.21,23840
+07019,PO BOX,0,East Orange,,,NJ,Essex County,America/New_York,862,NA,US,40.76,-74.21,1398
+07020,STANDARD,0,Edgewater,,,NJ,Bergen County,America/New_York,"201, 212, 332, 551, 646, 917",NA,US,40.82,-73.97,11260
+07021,STANDARD,0,Essex Fells,,,NJ,Essex County,America/New_York,"862, 973",NA,US,40.82,-74.28,2230
+07022,STANDARD,0,Fairview,,,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.81,-74,12320
+07023,STANDARD,0,Fanwood,,,NJ,Union County,America/New_York,908,NA,US,40.64,-74.38,7790
+07024,STANDARD,0,Fort Lee,,"Palisade, West Fort Lee",NJ,Bergen County,America/New_York,"201, 551",NA,US,40.85,-73.97,33890
+07026,STANDARD,0,Garfield,,"Outwater, Ritz",NJ,Bergen County,America/New_York,"201, 551, 862, 973",NA,US,40.87,-74.1,29120
+07027,STANDARD,0,Garwood,,,NJ,Union County,America/New_York,908,NA,US,40.65,-74.32,4250
+07028,STANDARD,0,Glen Ridge,,,NJ,Essex County,America/New_York,"862, 973",NA,US,40.8,-74.2,7970
+07029,STANDARD,0,Harrison,East Newark,,NJ,Hudson County,America/New_York,"201, 551, 862, 973",NA,US,40.74,-74.15,17770
+07030,STANDARD,0,Hoboken,,"Castle Point, Uptown, Washington Street",NJ,Hudson County,America/New_York,"201, 551",NA,US,40.75,-74.03,43540
+07031,STANDARD,0,North Arlington,N Arlington,,NJ,Bergen County,America/New_York,"201, 551, 862, 973",NA,US,40.79,-74.12,15150
+07032,STANDARD,0,Kearny,,"Arlington, South Kearny, West Arlington",NJ,Hudson County,America/New_York,"201, 551, 862, 973",NA,US,40.75,-74.11,35400
+07033,STANDARD,0,Kenilworth,,,NJ,Union County,America/New_York,"862, 908, 973",NA,US,40.67,-74.28,8070
+07034,STANDARD,0,Lake Hiawatha,,Lk Hiawatha,NJ,Morris County,America/New_York,"862, 973",NA,US,40.88,-74.38,8890
+07035,STANDARD,0,Lincoln Park,,,NJ,Morris County,America/New_York,"862, 973",NA,US,40.92,-74.3,9810
+07036,STANDARD,0,Linden,Winfield Park,"Tremley, Tremley Point",NJ,Union County,America/New_York,"347, 718, 732, 848, 908, 917, 929",NA,US,40.62,-74.23,41310
+07039,STANDARD,0,Livingston,,,NJ,Essex County,America/New_York,"862, 973",NA,US,40.78,-74.32,32120
+07040,STANDARD,0,Maplewood,,Maplecrest,NJ,Essex County,America/New_York,"862, 908, 973",NA,US,40.73,-74.27,24340
+07041,STANDARD,0,Millburn,,,NJ,Essex County,America/New_York,"862, 908, 973",NA,US,40.72,-74.3,7310
+07042,STANDARD,0,Montclair,,,NJ,Essex County,America/New_York,"862, 973",NA,US,40.82,-74.21,23660
+07043,STANDARD,0,Montclair,"Upper Montclair, Upr Montclair",,NJ,Essex County,America/New_York,"862, 973",NA,US,40.84,-74.2,12230
+07044,STANDARD,0,Verona,,,NJ,Essex County,America/New_York,"862, 973",NA,US,40.83,-74.24,13890
+07045,STANDARD,0,Montville,,"Lower Montville, Montville Township",NJ,Morris County,America/New_York,"862, 973",NA,US,40.9,-74.36,10330
+07046,STANDARD,0,Mountain Lakes,Mountain Lks,,NJ,Morris County,America/New_York,"862, 973",NA,US,40.89,-74.44,4660
+07047,STANDARD,0,North Bergen,,"Tyler Park, Woodcliff",NJ,Hudson County,America/New_York,"201, 212, 332, 551, 646, 917",NA,US,40.79,-74.03,50500
+07050,STANDARD,0,Orange,,,NJ,Essex County,America/New_York,"862, 973",NA,US,40.76,-74.23,26110
+07051,PO BOX,0,Orange,,,NJ,Essex County,America/New_York,862,NA,US,40.76,-74.23,860
+07052,STANDARD,0,West Orange,,Town Center,NJ,Essex County,America/New_York,"862, 973",NA,US,40.79,-74.26,44610
+07054,STANDARD,0,Parsippany,,"Parsippany Troy Hills, Troy Hills",NJ,Morris County,America/New_York,"862, 973",NA,US,40.85,-74.4,27910
+07055,STANDARD,0,Passaic,,"Dundee, Passaic Park",NJ,Passaic County,America/New_York,"201, 551, 862, 973",NA,US,40.85,-74.12,60860
+07057,STANDARD,0,Wallington,,,NJ,Bergen County,America/New_York,"201, 551, 862, 973",NA,US,40.85,-74.1,10560
+07058,STANDARD,0,Pine Brook,,Pinebrook,NJ,Morris County,America/New_York,"862, 973",NA,US,40.86,-74.34,5400
+07059,STANDARD,0,Warren,,,NJ,Somerset County,America/New_York,"732, 848, 908",NA,US,40.63,-74.51,16690
+07060,STANDARD,0,Plainfield,"N Plainfield, North Plainfield",Muhlenberg,NJ,Union County,America/New_York,"732, 848, 908",NA,US,40.62,-74.42,41090
+07061,PO BOX,0,Plainfield,,,NJ,Union County,America/New_York,908,NA,US,40.63,-74.4,1382
+07062,STANDARD,0,Plainfield,"N Plainfield, North Plainfield",,NJ,Union County,America/New_York,908,NA,US,40.63,-74.4,13450
+07063,STANDARD,0,Plainfield,"N Plainfield, North Plainfield",,NJ,Union County,America/New_York,"732, 848, 908",NA,US,40.61,-74.44,13340
+07064,STANDARD,0,Port Reading,,,NJ,Middlesex County,America/New_York,"347, 718, 732, 848, 917, 929",NA,US,40.57,-74.25,3850
+07065,STANDARD,0,Rahway,,,NJ,Union County,America/New_York,"732, 848, 908",NA,US,40.6,-74.28,26950
+07066,STANDARD,0,Clark,,,NJ,Union County,America/New_York,"732, 848, 908",NA,US,40.62,-74.31,15440
+07067,STANDARD,0,Colonia,,,NJ,Middlesex County,America/New_York,"732, 848",NA,US,40.59,-74.31,18210
+07068,STANDARD,0,Roseland,,,NJ,Essex County,America/New_York,"862, 973",NA,US,40.82,-74.3,6120
+07069,STANDARD,0,Watchung,Plainfield,,NJ,Somerset County,America/New_York,"732, 848, 908",NA,US,40.64,-74.44,6250
+07070,STANDARD,0,Rutherford,,,NJ,Bergen County,America/New_York,"201, 551, 862, 973",NA,US,40.81,-74.1,17100
+07071,STANDARD,0,Lyndhurst,,,NJ,Bergen County,America/New_York,"201, 551, 862, 973",NA,US,40.8,-74.11,20070
+07072,STANDARD,0,Carlstadt,,,NJ,Bergen County,America/New_York,"201, 551, 862, 973",NA,US,40.82,-74.06,5640
+07073,STANDARD,0,East Rutherford,E Rutherford,,NJ,Bergen County,America/New_York,"201, 551, 862, 973",NA,US,40.81,-74.08,8760
+07074,STANDARD,0,Moonachie,,,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.84,-74.05,2850
+07075,STANDARD,0,Wood Ridge,,,NJ,Bergen County,America/New_York,"201, 551, 862, 973",NA,US,40.85,-74.08,9940
+07076,STANDARD,0,Scotch Plains,,,NJ,Union County,America/New_York,"732, 848, 908",NA,US,40.63,-74.37,24400
+07077,STANDARD,0,Sewaren,,,NJ,Middlesex County,America/New_York,"347, 718, 732, 848, 917, 929",NA,US,40.55,-74.26,2490
+07078,STANDARD,0,Short Hills,,,NJ,Essex County,America/New_York,"862, 908, 973",NA,US,40.74,-74.33,14670
+07079,STANDARD,0,South Orange,,,NJ,Essex County,America/New_York,"862, 973",NA,US,40.74,-74.26,15020
+07080,STANDARD,0,South Plainfield,S Plainfield,,NJ,Middlesex County,America/New_York,"732, 848, 908",NA,US,40.57,-74.41,23540
+07081,STANDARD,0,Springfield,,,NJ,Union County,America/New_York,"862, 908, 973",NA,US,40.69,-74.32,16150
+07082,STANDARD,0,Towaco,,,NJ,Morris County,America/New_York,"862, 973",NA,US,40.93,-74.34,5730
+07083,STANDARD,0,Union,,"Chestnut, Townley, Union Center",NJ,Union County,America/New_York,"862, 908, 973",NA,US,40.69,-74.26,52890
+07086,STANDARD,0,Weehawken,,,NJ,Hudson County,America/New_York,"201, 551",NA,US,40.77,-74.02,14240
+07087,STANDARD,0,Union City,,"Bergenline, Summit Avenue",NJ,Hudson County,America/New_York,"201, 551",NA,US,40.77,-74.03,54430
+07088,STANDARD,0,Vauxhall,,,NJ,Union County,America/New_York,"862, 908, 973",NA,US,40.72,-74.29,2980
+07090,STANDARD,0,Westfield,,,NJ,Union County,America/New_York,"732, 848, 862, 908, 973",NA,US,40.65,-74.34,31090
+07091,PO BOX,0,Westfield,,,NJ,Union County,America/New_York,908,NA,US,40.65,-74.34,179
+07092,STANDARD,0,Mountainside,,,NJ,Union County,America/New_York,"862, 908, 973",NA,US,40.68,-74.36,7050
+07093,STANDARD,0,West New York,Guttenberg,"Monitor, Taurus",NJ,Hudson County,America/New_York,"201, 551",NA,US,40.79,-74.01,51430
+07094,STANDARD,0,Secaucus,,,NJ,Hudson County,America/New_York,"201, 551",NA,US,40.78,-74.06,18280
+07095,STANDARD,0,Woodbridge,,,NJ,Middlesex County,America/New_York,"732, 848",NA,US,40.55,-74.28,19840
+07096,PO BOX,0,Secaucus,,"Meadows, Plaza",NJ,Hudson County,America/New_York,201,NA,US,40.78,-74.06,210
+07097,UNIQUE,0,Jersey City,,Nj International And Bmc,NJ,Hudson County,America/New_York,201,NA,US,40.71,-74.06,16
+07099,UNIQUE,0,Kearny,,Usps,NJ,Hudson County,America/New_York,201,NA,US,40.75,-74.11,0
+07101,PO BOX,0,Newark,,,NJ,Essex County,America/New_York,862,NA,US,40.72,-74.17,2371
+07102,STANDARD,0,Newark,,"Academy, Midtown, Washington Park",NJ,Essex County,America/New_York,"201, 551, 862, 973",NA,US,40.74,-74.17,9000
+07103,STANDARD,0,Newark,,,NJ,Essex County,America/New_York,"862, 973",NA,US,40.74,-74.2,26020
+07104,STANDARD,0,Newark,,,NJ,Essex County,America/New_York,"201, 551, 862, 973",NA,US,40.77,-74.17,41550
+07105,STANDARD,0,Newark,,Ironbound,NJ,Essex County,America/New_York,"201, 551, 862, 973",NA,US,40.72,-74.14,34430
+07106,STANDARD,0,Newark,,Vailsburg,NJ,Essex County,America/New_York,"862, 973",NA,US,40.74,-74.23,26060
+07107,STANDARD,0,Newark,,Roseville,NJ,Essex County,America/New_York,"862, 973",NA,US,40.76,-74.19,32480
+07108,STANDARD,0,Newark,,,NJ,Essex County,America/New_York,"862, 973",NA,US,40.72,-74.2,21290
+07109,STANDARD,0,Belleville,,,NJ,Essex County,America/New_York,"201, 551, 862, 973",NA,US,40.79,-74.16,34610
+07110,STANDARD,0,Nutley,,,NJ,Essex County,America/New_York,"201, 551, 862, 973",NA,US,40.81,-74.15,27650
+07111,STANDARD,0,Irvington,,Township Of Irvington,NJ,Essex County,America/New_York,"862, 973",NA,US,40.72,-74.23,48200
+07112,STANDARD,0,Newark,,Weequahic,NJ,Essex County,America/New_York,"862, 973",NA,US,40.71,-74.21,22310
+07114,STANDARD,0,Newark,,,NJ,Essex County,America/New_York,"201, 551, 862, 908, 973",NA,US,40.72,-74.17,7300
+07175,UNIQUE,0,Newark,,Usps,NJ,Essex County,America/New_York,862,NA,US,40.72,-74.17,0
+07182,UNIQUE,1,Newark,Shared Firm Zip,,NJ,Essex County,America/New_York,862,NA,US,40.73,-74.17,0
+07184,UNIQUE,0,Newark,,Cenlar Bank,NJ,Essex County,America/New_York,862,NA,US,40.72,-74.17,0
+07188,UNIQUE,0,Newark,,Jp Morgan Chase,NJ,Essex County,America/New_York,862,NA,US,40.72,-74.17,0
+07189,UNIQUE,0,Newark,,Bank Of America,NJ,Essex County,America/New_York,862,NA,US,40.72,-74.17,0
+07191,UNIQUE,0,Newark,,Wachovia Bank,NJ,Essex County,America/New_York,862,NA,US,40.72,-74.17,0
+07192,UNIQUE,0,Newark,,Wachovia Bank,NJ,Essex County,America/New_York,862,NA,US,40.72,-74.17,0
+07193,UNIQUE,0,Newark,,Jp Morgan Chase,NJ,Essex County,America/New_York,862,NA,US,40.72,-74.17,0
+07194,UNIQUE,1,Newark,,Midlantic National Bank,NJ,Essex County,America/New_York,862,NA,US,40.73,-74.17,0
+07195,UNIQUE,0,Newark,,Bank Of New York,NJ,Essex County,America/New_York,862,NA,US,40.72,-74.17,0
+07198,UNIQUE,0,Newark,,Bank Of New York,NJ,Essex County,America/New_York,862,NA,US,40.72,-74.17,0
+07199,UNIQUE,0,Newark,,Merrill Lynch Inc,NJ,Essex County,America/New_York,862,NA,US,40.72,-74.17,0
+07201,STANDARD,0,Elizabeth,,"Betsytown, Peterstown, Union Square",NJ,Union County,America/New_York,"862, 908, 973",NA,US,40.67,-74.18,25240
+07202,STANDARD,0,Elizabeth,,"Bayway, Elmora, Parkandbush",NJ,Union County,America/New_York,"347, 718, 908, 917, 929",NA,US,40.65,-74.22,36580
+07203,STANDARD,0,Roselle,,,NJ,Union County,America/New_York,908,NA,US,40.65,-74.26,21090
+07204,STANDARD,0,Roselle Park,,,NJ,Union County,America/New_York,908,NA,US,40.67,-74.27,13090
+07205,STANDARD,0,Hillside,"Ind Hillside, Industrial Hillside",,NJ,Union County,America/New_York,"862, 908, 973",NA,US,40.69,-74.23,20860
+07206,STANDARD,0,Elizabethport,Elizabeth,,NJ,Union County,America/New_York,"347, 718, 908, 917, 929",NA,US,40.66,-74.19,27890
+07207,PO BOX,0,Elizabeth,,,NJ,Union County,America/New_York,908,NA,US,40.66,-74.19,2702
+07208,STANDARD,0,Elizabeth,,North Elizabeth,NJ,Union County,America/New_York,"862, 908, 973",NA,US,40.67,-74.23,27660
+07302,STANDARD,0,Jersey City,,,NJ,Hudson County,America/New_York,"201, 551",NA,US,40.72,-74.05,47300
+07303,PO BOX,0,Jersey City,,,NJ,Hudson County,America/New_York,201,NA,US,40.71,-74.06,2121
+07304,STANDARD,0,Jersey City,,,NJ,Hudson County,America/New_York,"201, 551, 862, 973",NA,US,40.71,-74.06,39500
+07305,STANDARD,0,Jersey City,,"Ellis Island, Greenville",NJ,Hudson County,America/New_York,"201, 212, 332, 347, 551, 646, 718, 862, 917, 929, 973",NA,US,40.7,-74.08,54450
+07306,STANDARD,0,Jersey City,,,NJ,Hudson County,America/New_York,"201, 551",NA,US,40.73,-74.07,44280
+07307,STANDARD,0,Jersey City,,,NJ,Hudson County,America/New_York,"201, 551",NA,US,40.75,-74.06,35820
+07308,PO BOX,0,Jersey City,,Five Corners,NJ,Hudson County,America/New_York,201,NA,US,40.71,-74.06,142
+07309,STANDARD,1,Jersey City,,General Lafayette,NJ,Hudson County,America/New_York,201,NA,US,40.71,-74.03,113
+07310,STANDARD,0,Jersey City,,,NJ,Hudson County,America/New_York,"201, 551",NA,US,40.73,-74.04,13310
+07311,STANDARD,0,Jersey City,,,NJ,Hudson County,America/New_York,"201, 551",NA,US,40.72,-74.03,1150
+07395,UNIQUE,0,Jersey City,,Usps,NJ,Hudson County,America/New_York,201,NA,US,40.72,-74.08,0
+07399,UNIQUE,0,Jersey City,,Pershing,NJ,Hudson County,America/New_York,201,NA,US,40.71,-74.06,0
+07401,STANDARD,0,Allendale,,,NJ,Bergen County,America/New_York,"201, 551",NA,US,41.03,-74.13,6690
+07403,STANDARD,0,Bloomingdale,,,NJ,Passaic County,America/New_York,"862, 973",NA,US,41.02,-74.33,7020
+07405,STANDARD,0,Butler,Kinnelon,"Fayson Lake, Fayson Lakes, High Crest, Lindy Lake",NJ,Morris County,America/New_York,"862, 973",NA,US,40.99,-74.34,17580
+07407,STANDARD,0,Elmwood Park,,,NJ,Bergen County,America/New_York,"201, 551, 862, 973",NA,US,40.9,-74.11,19760
+07410,STANDARD,0,Fair Lawn,,"Fairlawn, Radburn",NJ,Bergen County,America/New_York,"201, 551, 862, 973",NA,US,40.93,-74.11,34100
+07416,STANDARD,0,Franklin,,Beaver Lake,NJ,Sussex County,America/New_York,"862, 973",NA,US,41.11,-74.58,4960
+07417,STANDARD,0,Franklin Lakes,Franklin Lks,,NJ,Bergen County,America/New_York,"201, 551, 862, 973",NA,US,41,-74.2,11470
+07418,STANDARD,0,Glenwood,,,NJ,Sussex County,America/New_York,"845, 862, 973",NA,US,41.24,-74.48,2020
+07419,STANDARD,0,Hamburg,,Hardyston,NJ,Sussex County,America/New_York,"862, 973",NA,US,41.14,-74.57,8960
+07420,STANDARD,0,Haskell,,,NJ,Passaic County,America/New_York,"862, 973",NA,US,41.02,-74.3,4410
+07421,STANDARD,0,Hewitt,,"Awosting, Greenwood Lake, Upper Greenwood Lake",NJ,Passaic County,America/New_York,"845, 862, 973",NA,US,41.16,-74.35,6300
+07422,STANDARD,0,Highland Lakes,Highland Lks,Barry Lakes,NJ,Sussex County,America/New_York,"845, 862, 973",NA,US,41.17,-74.44,5890
+07423,STANDARD,0,Ho Ho Kus,,,NJ,Bergen County,America/New_York,"201, 551",NA,US,41,-74.1,4360
+07424,STANDARD,0,Little Falls,"West Paterson, Woodland Park","Great Notch, Singac",NJ,Passaic County,America/New_York,"862, 973",NA,US,40.87,-74.21,23380
+07428,PO BOX,0,Mc Afee,,Mcafee,NJ,Sussex County,America/New_York,862,NA,US,41.2,-74.55,607
+07430,STANDARD,0,Mahwah,,,NJ,Bergen County,America/New_York,"201, 551, 845",NA,US,41.08,-74.18,22090
+07432,STANDARD,0,Midland Park,,Midland Pk,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.99,-74.14,6760
+07435,STANDARD,0,Newfoundland,,"Green Pond, Greenpond",NJ,Passaic County,America/New_York,"862, 973",NA,US,41.07,-74.42,2280
+07436,STANDARD,0,Oakland,,,NJ,Bergen County,America/New_York,"201, 551, 862, 973",NA,US,41.03,-74.24,12430
+07438,STANDARD,0,Oak Ridge,,"Cozy Lake, Jefferson Township, Jefferson Twp, Lake Swannanoa",NJ,Morris County,America/New_York,"862, 973",NA,US,41.04,-74.48,10750
+07439,STANDARD,0,Ogdensburg,,,NJ,Sussex County,America/New_York,"862, 973",NA,US,41.07,-74.59,2200
+07440,STANDARD,0,Pequannock,,Pequannock Township,NJ,Morris County,America/New_York,"862, 973",NA,US,40.94,-74.29,4330
+07442,STANDARD,0,Pompton Lakes,,Pompton Falls,NJ,Passaic County,America/New_York,"201, 551, 862, 973",NA,US,41,-74.28,10580
+07444,STANDARD,0,Pompton Plains,Pompton Plns,,NJ,Morris County,America/New_York,"862, 973",NA,US,40.96,-74.3,10800
+07446,STANDARD,0,Ramsey,,Darlington,NJ,Bergen County,America/New_York,"201, 551",NA,US,41.05,-74.14,14570
+07450,STANDARD,0,Ridgewood,,,NJ,Bergen County,America/New_York,"201, 551, 862, 973",NA,US,40.98,-74.11,25380
+07451,PO BOX,0,Ridgewood,,,NJ,Bergen County,America/New_York,201,NA,US,40.98,-74.11,200
+07452,STANDARD,0,Glen Rock,,,NJ,Bergen County,America/New_York,"201, 551, 862, 973",NA,US,40.96,-74.13,12300
+07456,STANDARD,0,Ringwood,,"Cupsaw Lake, Erskine, Erskine Lakes, Skyline Lakes",NJ,Passaic County,America/New_York,"201, 551, 845, 862, 973",NA,US,41.11,-74.27,11540
+07457,STANDARD,0,Riverdale,,Pompton Junction,NJ,Morris County,America/New_York,"862, 973",NA,US,40.99,-74.3,3890
+07458,STANDARD,0,Saddle River,"U Saddle Riv, Upper Saddle River",,NJ,Bergen County,America/New_York,"201, 551, 845",NA,US,41.02,-74.09,11700
+07460,STANDARD,0,Stockholm,Hardyston,"Cliffwood Lake, Gerard, Lake Stockholm, Lake Tamarack, Silver Lake",NJ,Sussex County,America/New_York,"862, 973",NA,US,41.1,-74.53,2980
+07461,STANDARD,0,Sussex,Wantage,"Beemerville, Colesville, High Point, High Point Park, Wallkill Lake, Wantage Twp",NJ,Sussex County,America/New_York,"845, 862, 973",NA,US,41.2,-74.6,17150
+07462,STANDARD,0,Vernon,,,NJ,Sussex County,America/New_York,"845, 862, 973",NA,US,41.18,-74.51,5950
+07463,STANDARD,0,Waldwick,,,NJ,Bergen County,America/New_York,"201, 551",NA,US,41.01,-74.12,10000
+07465,STANDARD,0,Wanaque,,Midvale,NJ,Passaic County,America/New_York,"201, 551, 862, 973",NA,US,41.04,-74.29,6110
+07470,STANDARD,0,Wayne,,"Lionshead Lake, Mountain View, Packanack Lake, Packanack Lk, Pines Lake, Preakness",NJ,Passaic County,America/New_York,"862, 973",NA,US,40.94,-74.24,50280
+07474,PO BOX,0,Wayne,,,NJ,Passaic County,America/New_York,862,NA,US,40.94,-74.24,586
+07477,UNIQUE,1,Wayne,,State Farm Insurance,NJ,Passaic County,America/New_York,862,NA,US,40.92,-74.27,0
+07480,STANDARD,0,West Milford,,"Gordon Lakes, Pine Cliff Lake, Shady Lake, West Milford Lakes",NJ,Passaic County,America/New_York,"862, 973",NA,US,41.1,-74.39,14320
+07481,STANDARD,0,Wyckoff,,,NJ,Bergen County,America/New_York,"201, 551, 862, 973",NA,US,40.99,-74.16,16860
+07495,STANDARD,0,Mahwah,,,NJ,Bergen County,America/New_York,201,NA,US,41.1,-74.16,0
+07501,STANDARD,0,Paterson,,,NJ,Passaic County,America/New_York,"862, 973",NA,US,40.91,-74.16,31080
+07502,STANDARD,0,Paterson,Totowa,Hillcrest,NJ,Passaic County,America/New_York,"862, 973",NA,US,40.92,-74.19,15680
+07503,STANDARD,0,Paterson,,South Paterson,NJ,Passaic County,America/New_York,"201, 551, 862, 973",NA,US,40.9,-74.15,17790
+07504,STANDARD,0,Paterson,,,NJ,Passaic County,America/New_York,"201, 551, 862, 973",NA,US,40.91,-74.14,12670
+07505,STANDARD,0,Paterson,,,NJ,Passaic County,America/New_York,"862, 973",NA,US,40.92,-74.17,2050
+07506,STANDARD,0,Hawthorne,,,NJ,Passaic County,America/New_York,"201, 551, 862, 973",NA,US,40.95,-74.15,18090
+07507,PO BOX,0,Hawthorne,,,NJ,Passaic County,America/New_York,862,NA,US,40.95,-74.15,202
+07508,STANDARD,0,Haledon,"North Haledon, Paterson, Prospect Park",Prospect Pk,NJ,Passaic County,America/New_York,"201, 551, 862, 973",NA,US,40.96,-74.18,22670
+07509,PO BOX,0,Paterson,,,NJ,Passaic County,America/New_York,862,NA,US,40.91,-74.16,2343
+07510,STANDARD,0,Paterson,,,NJ,Passaic County,America/New_York,"862, 973",NA,US,40.91,-74.16,0
+07511,PO BOX,0,Totowa,Paterson,,NJ,Passaic County,America/New_York,862,NA,US,40.9,-74.22,317
+07512,STANDARD,0,Totowa,Paterson,Totowa Boro,NJ,Passaic County,America/New_York,"862, 973",NA,US,40.9,-74.22,10600
+07513,STANDARD,0,Paterson,,Peoples Park,NJ,Passaic County,America/New_York,"201, 551, 862, 973",NA,US,40.91,-74.15,11150
+07514,STANDARD,0,Paterson,,,NJ,Passaic County,America/New_York,"201, 551, 862, 973",NA,US,40.92,-74.14,17440
+07522,STANDARD,0,Paterson,,,NJ,Passaic County,America/New_York,"862, 973",NA,US,40.92,-74.18,20450
+07524,STANDARD,0,Paterson,,,NJ,Passaic County,America/New_York,"862, 973",NA,US,40.93,-74.16,12280
+07533,PO BOX,0,Paterson,,South Paterson,NJ,Passaic County,America/New_York,862,NA,US,40.91,-74.16,168
+07538,PO BOX,0,Haledon,Paterson,"North Haledon, Prospect Park",NJ,Passaic County,America/New_York,862,NA,US,40.93,-74.18,349
+07543,PO BOX,0,Paterson,,Peoples Park,NJ,Passaic County,America/New_York,862,NA,US,40.91,-74.16,462
+07544,PO BOX,0,Paterson,,,NJ,Passaic County,America/New_York,862,NA,US,40.91,-74.16,950
+07601,STANDARD,0,Hackensack,,Hack,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.88,-74.04,39440
+07602,PO BOX,0,Hackensack,,,NJ,Bergen County,America/New_York,201,NA,US,40.88,-74.04,419
+07603,STANDARD,0,Bogota,,,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.87,-74.03,8260
+07604,STANDARD,0,Hasbrouck Heights,Hasbrouck Hts,,NJ,Bergen County,America/New_York,"201, 551, 862, 973",NA,US,40.86,-74.07,11540
+07605,STANDARD,0,Leonia,,,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.86,-73.99,8560
+07606,STANDARD,0,South Hackensack,S Hackensack,,NJ,Bergen County,America/New_York,"201, 551, 862, 973",NA,US,40.86,-74.04,2430
+07607,STANDARD,0,Maywood,,,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.9,-74.06,9220
+07608,STANDARD,0,Teterboro,,,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.85,-74.06,57
+07620,PO BOX,0,Alpine,,,NJ,Bergen County,America/New_York,"201, 551, 845, 914",NA,US,40.95,-73.92,1804
+07621,STANDARD,0,Bergenfield,,,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.92,-73.99,26770
+07624,STANDARD,0,Closter,,,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.97,-73.96,8410
+07626,STANDARD,0,Cresskill,,,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.94,-73.96,8570
+07627,STANDARD,0,Demarest,,,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.95,-73.95,5010
+07628,STANDARD,0,Dumont,,,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.94,-73.99,17020
+07630,STANDARD,0,Emerson,,,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.97,-74.02,6990
+07631,STANDARD,0,Englewood,,,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.89,-73.97,25650
+07632,STANDARD,0,Englewood Cliffs,"Englewd Clfs, Englewood",,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.88,-73.94,5610
+07640,STANDARD,0,Harrington Park,Harrington Pk,,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.98,-73.98,4800
+07641,STANDARD,0,Haworth,,,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.96,-73.99,3440
+07642,STANDARD,0,Hillsdale,,,NJ,Bergen County,America/New_York,"201, 551",NA,US,41,-74.04,10220
+07643,STANDARD,0,Little Ferry,,,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.84,-74.04,9730
+07644,STANDARD,0,Lodi,,,NJ,Bergen County,America/New_York,"201, 551, 862, 973",NA,US,40.88,-74.08,22350
+07645,STANDARD,0,Montvale,,,NJ,Bergen County,America/New_York,"201, 551, 845",NA,US,41.05,-74.04,9070
+07646,STANDARD,0,New Milford,,N Milford,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.93,-74.02,15730
+07647,STANDARD,0,Northvale,Rockleigh,,NJ,Bergen County,America/New_York,"201, 551, 845",NA,US,41,-73.95,4850
+07648,STANDARD,0,Norwood,,,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.99,-73.95,5560
+07649,STANDARD,0,Oradell,,,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.95,-74.03,8340
+07650,STANDARD,0,Palisades Park,Palisades Pk,,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.84,-73.99,16770
+07652,STANDARD,0,Paramus,,,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.94,-74.07,25260
+07653,PO BOX,0,Paramus,,,NJ,Bergen County,America/New_York,201,NA,US,40.94,-74.07,208
+07656,STANDARD,0,Park Ridge,,,NJ,Bergen County,America/New_York,"201, 551",NA,US,41.03,-74.04,8620
+07657,STANDARD,0,Ridgefield,,Morsemere,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.83,-74.01,10450
+07660,STANDARD,0,Ridgefield Park,Ridgefield Pk,,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.85,-74.02,12340
+07661,STANDARD,0,River Edge,,,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.92,-74.04,11670
+07662,STANDARD,0,Rochelle Park,,,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.91,-74.08,5520
+07663,STANDARD,0,Saddle Brook,,,NJ,Bergen County,America/New_York,"201, 551, 862, 973",NA,US,40.9,-74.09,13950
+07666,STANDARD,0,Teaneck,,West Englewood,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.88,-74.01,39430
+07670,STANDARD,0,Tenafly,,,NJ,Bergen County,America/New_York,"201, 551",NA,US,40.91,-73.95,14950
+07675,STANDARD,0,Westwood,"Old Tappan, River Vale, Rivervale",,NJ,Bergen County,America/New_York,"201, 551, 845",NA,US,41,-74,26210
+07676,STANDARD,0,Township Of Washington,"Twp Washingtn, Twp Washinton, Washington Twps","Washington Tnshp, Washington Township, Washington Twnshp, Washington Twp, Washington Twsp",NJ,Bergen County,America/New_York,"201, 551",NA,US,40.98,-74.06,9200
+07677,STANDARD,0,Woodcliff Lake,"Westwood, Woodcliff Lk",,NJ,Bergen County,America/New_York,"201, 551",NA,US,41.02,-74.05,6210
+07699,UNIQUE,0,Teterboro,,"Nnj Metro P&Dc, Usps",NJ,Bergen County,America/New_York,201,NA,US,40.85,-74.06,0
+07701,STANDARD,0,Red Bank,Tinton Falls,Westboro,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.36,-74.08,22540
+07702,STANDARD,0,Shrewsbury,Red Bank,,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.32,-74.05,4090
+07703,STANDARD,0,Fort Monmouth,Red Bank,,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.32,-74.04,701
+07704,STANDARD,0,Fair Haven,Red Bank,,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.36,-74.03,6330
+07709,UNIQUE,1,Red Bank,,Jersey Central Power Light,NJ,Monmouth County,America/New_York,732,NA,US,40.23,-74,0
+07710,PO BOX,0,Adelphia,,,NJ,Monmouth County,America/New_York,732,NA,US,40.21,-74.25,209
+07711,STANDARD,0,Allenhurst,"Loch Arbour, W Allenhurst, West Allenhurst",,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.24,-74.01,1190
+07712,STANDARD,0,Asbury Park,"Interlaken, Ocean, Tinton Falls","Wanamassa, Wayside",NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.22,-74.01,34560
+07715,UNIQUE,0,Belmar,,Nj Natural Gas Co,NJ,Monmouth County,America/New_York,732,NA,US,40.17,-74.02,0
+07716,STANDARD,0,Atlantic Highlands,Atlantic Hlds,Atlantic Hl,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.4,-74.03,7870
+07717,STANDARD,0,Avon By The Sea,Avon By Sea,Avon,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.19,-74.01,1620
+07718,STANDARD,0,Belford,,,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.42,-74.09,5850
+07719,STANDARD,0,Belmar,"Lake Como, Wall, Wall Township","S Belmar, Shark River Manor, South Belmar, W Belmar, Wall Twp, West Belmar",NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.17,-74.02,20040
+07720,STANDARD,0,Bradley Beach,,,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.2,-74.01,3450
+07721,STANDARD,0,Cliffwood,,,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.44,-74.23,3760
+07722,STANDARD,0,Colts Neck,,"Earle Naval Weapons Station, Phalanx, Vanderburg",NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.28,-74.16,9960
+07723,STANDARD,0,Deal,"Ocean Townshp, Ocean Twp",Deal Park,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.25,-74,830
+07724,STANDARD,0,Eatontown,Tinton Falls,"Monmouth, Shrewsbury Township, Vail Homes",NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.29,-74.05,21240
+07726,STANDARD,0,Englishtown,Manalapan,,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.29,-74.36,43040
+07727,STANDARD,0,Farmingdale,"Tinton Falls, Wall Township","Wall, Wall Twp",NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.19,-74.17,7580
+07728,STANDARD,0,Freehold,,"East Freehold, Georgia, Jerseyville, Millhurst",NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.25,-74.27,51570
+07730,STANDARD,0,Hazlet,,,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.42,-74.17,16370
+07731,STANDARD,0,Howell,Wall Township,Wall Twp,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.14,-74.19,37990
+07732,STANDARD,0,Highlands,Sandy Hook,"Gateway National Recreation, Monmouth Hills",NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.4,-73.99,3650
+07733,STANDARD,0,Holmdel,,Holmdel Village,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.37,-74.17,16900
+07734,STANDARD,0,Keansburg,"Hazlet Township, Hazlet Twp","East Keansburg, Ideal Beach, W Keansburg, West Keansburg",NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.44,-74.13,10610
+07735,STANDARD,0,Keyport,Union Beach,"Cliffwood Bch, Cliffwood Beach",NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.43,-74.2,16870
+07737,STANDARD,0,Leonardo,,,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.41,-74.06,3910
+07738,STANDARD,0,Lincroft,,,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.34,-74.12,7150
+07739,STANDARD,0,Little Silver,,Little Silver Point,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.33,-74.03,6190
+07740,STANDARD,0,Long Branch,Elberon,West End,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.29,-73.98,24450
+07746,STANDARD,0,Marlboro,,Bradevelt,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.31,-74.25,18580
+07747,STANDARD,0,Matawan,Aberdeen,Strathmore,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.41,-74.23,29670
+07748,STANDARD,0,Middletown,"N Middletown, New Monmouth, North Middletown",,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.39,-74.11,27180
+07750,STANDARD,0,Monmouth Beach,Monmouth Bch,,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.33,-73.98,3040
+07751,STANDARD,0,Morganville,,,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.36,-74.25,21100
+07752,PO BOX,0,Navesink,,,NJ,Monmouth County,America/New_York,732,NA,US,40.39,-74.11,294
+07753,STANDARD,0,Neptune,"Neptune City, Tinton Falls, Wall Township","Shark River Hills, Wall",NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.21,-74.08,33600
+07754,PO BOX,0,Neptune,,,NJ,Monmouth County,America/New_York,732,NA,US,40.21,-74.08,557
+07755,STANDARD,0,Oakhurst,,Elberon Park,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.26,-74.02,5490
+07756,STANDARD,0,Ocean Grove,,,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.21,-74.01,2210
+07757,STANDARD,0,Oceanport,,"Monmouth Park, Sands Point",NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.31,-74.02,5680
+07758,STANDARD,0,Port Monmouth,,Cedar Beach,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.43,-74.1,4480
+07760,STANDARD,0,Rumson,"Locust, Sea Bright",,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.36,-74,9580
+07762,STANDARD,0,Spring Lake,,"Spring Heights, Spring Lake Heights, Wall Township, Wall Twp",NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.15,-74.02,7900
+07763,PO BOX,0,Tennent,,,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.29,-74.36,86
+07764,STANDARD,0,West Long Branch,W Long Branch,,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.29,-74.01,6130
+07765,PO BOX,0,Wickatunk,,,NJ,Monmouth County,America/New_York,732,NA,US,40.35,-74.26,54
+07799,STANDARD,0,Eatontown,,,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.29,-74.05,0
+07801,STANDARD,0,Dover,,Victory Gardens,NJ,Morris County,America/New_York,"862, 973",NA,US,40.88,-74.55,22900
+07802,PO BOX,0,Dover,,,NJ,Morris County,America/New_York,862,NA,US,40.88,-74.55,1307
+07803,STANDARD,0,Mine Hill,Dover,,NJ,Morris County,America/New_York,"862, 973",NA,US,40.87,-74.6,3720
+07806,STANDARD,0,Picatinny Arsenal,"Dover, Picatinny Ars",,NJ,Morris County,America/New_York,"973, 862",NA,US,40.93,-74.54,0
+07820,PO BOX,0,Allamuchy,,,NJ,Warren County,America/New_York,908,NA,US,40.93,-74.81,299
+07821,STANDARD,0,Andover,"Byram Township, Byram Twp, Green Township, Green Twp",,NJ,Sussex County,America/New_York,"862, 908, 973",NA,US,40.98,-74.74,8460
+07822,STANDARD,0,Augusta,,,NJ,Sussex County,America/New_York,"862, 973",NA,US,41.14,-74.71,1000
+07823,STANDARD,0,Belvidere,,,NJ,Warren County,America/New_York,"272, 484, 570, 610, 835, 908",NA,US,40.82,-75.07,6310
+07825,STANDARD,0,Blairstown,"Hardwick, Johnsonburg",,NJ,Warren County,America/New_York,"272, 570, 862, 908, 973",NA,US,40.98,-74.96,8510
+07826,STANDARD,0,Branchville,Sandyston,,NJ,Sussex County,America/New_York,"862, 908, 973",NA,US,41.14,-74.74,5410
+07827,STANDARD,0,Montague,"Branchville, Sandyston",,NJ,Sussex County,America/New_York,"272, 570, 845, 862, 973",NA,US,41.29,-74.74,3570
+07828,STANDARD,0,Budd Lake,,Mount Olive,NJ,Morris County,America/New_York,"862, 908, 973",NA,US,40.87,-74.73,13420
+07829,PO BOX,0,Buttzville,,,NJ,Warren County,America/New_York,908,NA,US,40.82,-75.04,154
+07830,STANDARD,0,Califon,"Tewksbury Township, Tewksbury Twp",,NJ,Hunterdon County,America/New_York,908,NA,US,40.72,-74.79,6220
+07831,STANDARD,0,Changewater,,,NJ,Warren County,America/New_York,908,NA,US,40.74,-74.95,142
+07832,STANDARD,0,Columbia,,,NJ,Warren County,America/New_York,"272, 484, 570, 610, 835, 908",NA,US,40.95,-75.06,3470
+07833,PO BOX,0,Delaware,,,NJ,Warren County,America/New_York,"272, 570, 908",NA,US,40.89,-75.07,170
+07834,STANDARD,0,Denville,,Parsippany Troy Hills,NJ,Morris County,America/New_York,"862, 973",NA,US,40.89,-74.48,17580
+07836,STANDARD,0,Flanders,"Roxbury Township, Roxbury Twp",,NJ,Morris County,America/New_York,"862, 908, 973",NA,US,40.84,-74.7,12060
+07837,PO BOX,0,Glasser,,,NJ,Sussex County,America/New_York,862,NA,US,40.98,-74.63,135
+07838,STANDARD,0,Great Meadows,,,NJ,Warren County,America/New_York,908,NA,US,40.89,-74.91,3100
+07839,PO BOX,0,Greendell,,,NJ,Sussex County,America/New_York,862,NA,US,40.97,-74.81,182
+07840,STANDARD,0,Hackettstown,,Allamuchy Twp,NJ,Warren County,America/New_York,"862, 908, 973",NA,US,40.85,-74.82,28580
+07842,PO BOX,0,Hibernia,,,NJ,Morris County,America/New_York,"862, 973",NA,US,40.94,-74.5,170
+07843,STANDARD,0,Hopatcong,,,NJ,Sussex County,America/New_York,"862, 973",NA,US,40.95,-74.65,10850
+07844,PO BOX,0,Hope,,,NJ,Warren County,America/New_York,908,NA,US,40.91,-74.97,669
+07845,PO BOX,0,Ironia,,,NJ,Morris County,America/New_York,862,NA,US,40.85,-74.57,265
+07846,PO BOX,0,Johnsonburg,,,NJ,Warren County,America/New_York,908,NA,US,40.97,-74.88,225
+07847,STANDARD,0,Kenvil,,,NJ,Morris County,America/New_York,"862, 973",NA,US,40.88,-74.62,1730
+07848,STANDARD,0,Lafayette,,,NJ,Sussex County,America/New_York,"862, 973",NA,US,41.09,-74.68,3890
+07849,STANDARD,0,Lake Hopatcong,Lk Hopatcong,,NJ,Morris County,America/New_York,"862, 973",NA,US,40.96,-74.61,8020
+07850,STANDARD,0,Landing,,,NJ,Morris County,America/New_York,"862, 973",NA,US,40.9,-74.66,6170
+07851,STANDARD,0,Layton,Sandyston,,NJ,Sussex County,America/New_York,"272, 570, 862, 973",NA,US,41.2,-74.86,350
+07852,STANDARD,0,Ledgewood,,,NJ,Morris County,America/New_York,"862, 973",NA,US,40.88,-74.66,3870
+07853,STANDARD,0,Long Valley,,,NJ,Morris County,America/New_York,"862, 908, 973",NA,US,40.78,-74.76,12870
+07855,PO BOX,0,Middleville,,,NJ,Sussex County,America/New_York,862,NA,US,41.06,-74.89,137
+07856,STANDARD,0,Mount Arlington,Mt Arlington,,NJ,Morris County,America/New_York,"862, 973",NA,US,40.91,-74.64,4260
+07857,STANDARD,0,Netcong,,,NJ,Morris County,America/New_York,"862, 973",NA,US,40.9,-74.7,3100
+07860,STANDARD,0,Newton,"Fredon, Fredon Township, Fredon Twp",,NJ,Sussex County,America/New_York,"862, 908, 973",NA,US,41.05,-74.75,22550
+07863,STANDARD,0,Oxford,,,NJ,Warren County,America/New_York,908,NA,US,40.81,-74.99,3710
+07865,STANDARD,0,Port Murray,,,NJ,Warren County,America/New_York,908,NA,US,40.79,-74.91,2710
+07866,STANDARD,0,Rockaway,"Rockaway Boro, Rockaway Borough",,NJ,Morris County,America/New_York,"862, 973",NA,US,40.95,-74.49,22550
+07869,STANDARD,0,Randolph,"Chester Twp, Dover",,NJ,Morris County,America/New_York,"862, 908, 973",NA,US,40.84,-74.58,25560
+07870,PO BOX,0,Schooleys Mountain,Schooleys Mtn,,NJ,Morris County,America/New_York,908,NA,US,40.8,-74.82,135
+07871,STANDARD,0,Sparta,,,NJ,Sussex County,America/New_York,"862, 973",NA,US,41.04,-74.62,21010
+07874,STANDARD,0,Stanhope,,,NJ,Sussex County,America/New_York,"862, 908, 973",NA,US,40.91,-74.7,8320
+07875,PO BOX,0,Stillwater,,,NJ,Sussex County,America/New_York,862,NA,US,41.05,-74.86,301
+07876,STANDARD,0,Succasunna,,,NJ,Morris County,America/New_York,"862, 908, 973",NA,US,40.85,-74.65,10280
+07877,PO BOX,0,Swartswood,,,NJ,Sussex County,America/New_York,862,NA,US,41.09,-74.84,271
+07878,PO BOX,0,Mount Tabor,,Tabor,NJ,Morris County,America/New_York,"862, 973",NA,US,40.87,-74.48,990
+07879,PO BOX,0,Tranquility,,,NJ,Sussex County,America/New_York,862,NA,US,40.95,-74.8,235
+07880,PO BOX,0,Vienna,,,NJ,Warren County,America/New_York,908,NA,US,40.88,-74.88,235
+07881,STANDARD,0,Wallpack Center,Wallpack Ctr,,NJ,Sussex County,America/New_York,"272, 570, 862, 908, 973",NA,US,41.12,-74.93,0
+07882,STANDARD,0,Washington,,,NJ,Warren County,America/New_York,908,NA,US,40.75,-74.98,13650
+07885,STANDARD,0,Wharton,,,NJ,Morris County,America/New_York,"862, 973",NA,US,40.89,-74.58,11920
+07890,UNIQUE,0,Branchville,,Selected Risks Insurance Co,NJ,Sussex County,America/New_York,862,NA,US,41.14,-74.74,0
+07901,STANDARD,0,Summit,,,NJ,Union County,America/New_York,"862, 908, 973",NA,US,40.71,-74.36,23160
+07902,PO BOX,0,Summit,,,NJ,Union County,America/New_York,908,NA,US,40.71,-74.36,360
+07920,STANDARD,0,Basking Ridge,,,NJ,Somerset County,America/New_York,"732, 848, 862, 908, 973",NA,US,40.67,-74.56,27560
+07921,STANDARD,0,Bedminster,,,NJ,Somerset County,America/New_York,908,NA,US,40.65,-74.67,7190
+07922,STANDARD,0,Berkeley Heights,Berkeley Hts,,NJ,Union County,America/New_York,"862, 908, 973",NA,US,40.67,-74.42,12900
+07924,STANDARD,0,Bernardsville,,,NJ,Somerset County,America/New_York,"862, 908, 973",NA,US,40.73,-74.59,7600
+07926,PO BOX,0,Brookside,,,NJ,Morris County,America/New_York,"862, 973",NA,US,40.8,-74.57,1063
+07927,STANDARD,0,Cedar Knolls,,,NJ,Morris County,America/New_York,"862, 973",NA,US,40.82,-74.45,3850
+07928,STANDARD,0,Chatham,Chatham Twp,,NJ,Morris County,America/New_York,"862, 908, 973",NA,US,40.74,-74.38,19870
+07930,STANDARD,0,Chester,,,NJ,Morris County,America/New_York,"862, 908, 973",NA,US,40.78,-74.69,8920
+07931,STANDARD,0,Far Hills,,,NJ,Somerset County,America/New_York,"862, 908, 973",NA,US,40.69,-74.62,3300
+07932,STANDARD,0,Florham Park,,,NJ,Morris County,America/New_York,"862, 973",NA,US,40.77,-74.39,11620
+07933,STANDARD,0,Gillette,,,NJ,Morris County,America/New_York,"862, 908, 973",NA,US,40.7,-74.47,3100
+07934,STANDARD,0,Gladstone,,,NJ,Somerset County,America/New_York,"862, 908, 973",NA,US,40.72,-74.67,1360
+07935,STANDARD,0,Green Village,,,NJ,Morris County,America/New_York,"862, 908, 973",NA,US,40.74,-74.45,610
+07936,STANDARD,0,East Hanover,,,NJ,Morris County,America/New_York,"862, 973",NA,US,40.81,-74.36,10950
+07938,PO BOX,0,Liberty Corner,Liberty Cor,,NJ,Somerset County,America/New_York,908,NA,US,40.68,-74.56,267
+07939,STANDARD,0,Lyons,Basking Ridge,,NJ,Somerset County,America/New_York,908,NA,US,40.67,-74.55,151
+07940,STANDARD,0,Madison,,,NJ,Morris County,America/New_York,"862, 973",NA,US,40.75,-74.41,15030
+07945,STANDARD,0,Mendham,"Mendham Township, Mendham Twp",,NJ,Morris County,America/New_York,"862, 908, 973",NA,US,40.76,-74.59,9570
+07946,STANDARD,0,Millington,,,NJ,Morris County,America/New_York,"862, 908, 973",NA,US,40.66,-74.51,3120
+07950,STANDARD,0,Morris Plains,"Greystone Park, Greystone Pk",,NJ,Morris County,America/New_York,"862, 973",NA,US,40.83,-74.48,20510
+07960,STANDARD,0,Morristown,,,NJ,Morris County,America/New_York,"862, 908, 973",NA,US,40.79,-74.47,40630
+07961,PO BOX,0,Convent Station,"Convent Sta, Morristown",,NJ,Morris County,America/New_York,"862, 973",NA,US,40.78,-74.44,450
+07962,PO BOX,0,Morristown,,,NJ,Morris County,America/New_York,862,NA,US,40.79,-74.47,365
+07963,PO BOX,0,Morristown,,,NJ,Morris County,America/New_York,862,NA,US,40.79,-74.47,348
+07970,PO BOX,0,Mount Freedom,,,NJ,Morris County,America/New_York,"862, 973",NA,US,40.81,-74.57,140
+07974,STANDARD,0,New Providence,New Providnce,Murray Hill,NJ,Union County,America/New_York,"862, 908, 973",NA,US,40.7,-74.4,12790
+07976,STANDARD,0,New Vernon,,,NJ,Morris County,America/New_York,"862, 908, 973",NA,US,40.73,-74.48,1080
+07977,PO BOX,0,Peapack,,,NJ,Somerset County,America/New_York,908,NA,US,40.71,-74.65,954
+07978,PO BOX,0,Pluckemin,,,NJ,Somerset County,America/New_York,908,NA,US,40.66,-74.68,166
+07979,PO BOX,0,Pottersville,,,NJ,Hunterdon County,America/New_York,908,NA,US,40.7,-74.72,659
+07980,STANDARD,0,Stirling,,,NJ,Morris County,America/New_York,908,NA,US,40.68,-74.49,2370
+07981,STANDARD,0,Whippany,,,NJ,Morris County,America/New_York,"862, 973",NA,US,40.82,-74.41,9080
+07983,UNIQUE,1,Whippany,Corporate Mailings,,NJ,Morris County,America/New_York,862,NA,US,40.82,-74.41,0
+07999,STANDARD,0,Whippany,,,NJ,Morris County,America/New_York,"862, 973",NA,US,40.82,-74.41,0
+08001,PO BOX,0,Alloway,,Paradise Lakes,NJ,Salem County,America/New_York,856,NA,US,39.56,-75.34,1362
+08002,STANDARD,0,Cherry Hill,,"Cherry Hill Township, Ellisburg, Erlton",NJ,Camden County,America/New_York,856,NA,US,39.93,-75.03,21600
+08003,STANDARD,0,Cherry Hill,,"Cherry Hill Township, Woodcrest",NJ,Camden County,America/New_York,856,NA,US,39.88,-74.97,30220
+08004,STANDARD,0,Atco,,"Waterford Township, West Atco",NJ,Camden County,America/New_York,"609, 640, 856",NA,US,39.76,-74.85,10730
+08005,STANDARD,0,Barnegat,,"Barnegat Township, Warren Grove",NJ,Ocean County,America/New_York,"609, 640",NA,US,39.75,-74.22,25770
+08006,PO BOX,0,Barnegat Light,Barnegat Lgt,Barnegat Light Boro,NJ,Ocean County,America/New_York,"609, 640, 732, 848",NA,US,39.75,-74.11,716
+08007,STANDARD,0,Barrington,,,NJ,Camden County,America/New_York,856,NA,US,39.87,-75.05,4670
+08008,STANDARD,0,Beach Haven,"Harvey Cedars, Long Bch Twp, Long Beach, Long Beach Township, Ship Bottom, Surf City","Brant Beach, Harvey Cedars Boro, High Bar Harbor, Loveladies, North Beach, Ship Bottom Boro, Surf City Boro",NJ,Ocean County,America/New_York,"609, 640, 732, 848",NA,US,39.54,-74.3,6950
+08009,STANDARD,0,Berlin,Berlin Boro,"Albion, East Berlin, Tansboro",NJ,Camden County,America/New_York,"609, 640, 856",NA,US,39.79,-74.93,13450
+08010,STANDARD,0,Beverly,"Edgewater Park, Edgewater Prk",,NJ,Burlington County,America/New_York,"215, 267, 445, 609, 640, 856",NA,US,40.06,-74.92,9570
+08011,PO BOX,0,Birmingham,,,NJ,Burlington County,America/New_York,"609, 640",NA,US,39.98,-74.71,120
+08012,STANDARD,0,Blackwood,Turnersville,"Blenheim, Chews Landing, Hilltop, Lakeland",NJ,Camden County,America/New_York,856,NA,US,39.79,-75.06,34760
+08014,STANDARD,0,Bridgeport,,,NJ,Gloucester County,America/New_York,"484, 610, 835, 856",NA,US,39.8,-75.34,420
+08015,STANDARD,0,Browns Mills,,,NJ,Burlington County,America/New_York,"609, 640, 732, 848",NA,US,39.95,-74.55,17540
+08016,STANDARD,0,Burlington,"Burlington City, Burlington Township, Burlngtn City, Burlngtn Twp",,NJ,Burlington County,America/New_York,"215, 267, 445, 609, 640",NA,US,40.07,-74.85,31770
+08018,PO BOX,0,Cedar Brook,,,NJ,Camden County,America/New_York,856,NA,US,39.72,-74.9,307
+08019,STANDARD,0,Chatsworth,,,NJ,Burlington County,America/New_York,"609, 640, 732, 848",NA,US,39.78,-74.53,850
+08020,STANDARD,0,Clarksboro,,,NJ,Gloucester County,America/New_York,856,NA,US,39.8,-75.22,2960
+08021,STANDARD,0,Clementon,"Laurel Spgs, Laurel Springs, Lindenwold, Pine Hill, Pine Valley",,NJ,Camden County,America/New_York,856,NA,US,39.8,-74.98,40820
+08022,STANDARD,0,Columbus,,Mansfield,NJ,Burlington County,America/New_York,"609, 640",NA,US,40.06,-74.68,9100
+08023,PO BOX,0,Deepwater,,,NJ,Salem County,America/New_York,"302, 856",NA,US,39.69,-75.5,526
+08025,PO BOX,0,Ewan,,,NJ,Gloucester County,America/New_York,856,NA,US,39.71,-75.23,192
+08026,STANDARD,0,Gibbsboro,,,NJ,Camden County,America/New_York,856,NA,US,39.83,-74.96,2210
+08027,STANDARD,0,Gibbstown,,,NJ,Gloucester County,America/New_York,"484, 610, 835, 856",NA,US,39.82,-75.27,4430
+08028,STANDARD,0,Glassboro,,Aura,NJ,Gloucester County,America/New_York,856,NA,US,39.7,-75.11,15320
+08029,STANDARD,0,Glendora,,,NJ,Camden County,America/New_York,856,NA,US,39.84,-75.06,4250
+08030,STANDARD,0,Gloucester City,"Brooklawn, Gloucester Cy, Gloucstr City",Gloucester,NJ,Camden County,America/New_York,"215, 267, 445, 856",NA,US,39.89,-75.11,11790
+08031,STANDARD,0,Bellmawr,,"Gloucester, Gloucstr City",NJ,Camden County,America/New_York,856,NA,US,39.86,-75.09,10360
+08032,STANDARD,0,Grenloch,,,NJ,Gloucester County,America/New_York,856,NA,US,39.78,-75.06,431
+08033,STANDARD,0,Haddonfield,,"East Haddonfield, Tavistock",NJ,Camden County,America/New_York,856,NA,US,39.89,-75.03,16920
+08034,STANDARD,0,Cherry Hill,,"Ashland, Cherry Hill Township",NJ,Camden County,America/New_York,856,NA,US,39.9,-74.99,18350
+08035,STANDARD,0,Haddon Heights,"Haddon Hgts, Haddon Hts",,NJ,Camden County,America/New_York,856,NA,US,39.88,-75.07,7180
+08036,STANDARD,0,Hainesport,"Hainesport Township, Hainesprt Twp",,NJ,Burlington County,America/New_York,"609, 640, 856",NA,US,39.98,-74.82,6010
+08037,STANDARD,0,Hammonton,"Batsto, Blue Anchor, Mullica","Ancora, Braddock, Elm, Folsom, Nesco, Rosedale, Sweetwater",NJ,Atlantic County,America/New_York,"609, 640, 856",NA,US,39.65,-74.77,21680
+08038,PO BOX,0,Hancocks Bridge,Hancocks Brg,,NJ,Salem County,America/New_York,"302, 856",NA,US,39.47,-75.45,290
+08039,PO BOX,0,Harrisonville,,,NJ,Gloucester County,America/New_York,856,NA,US,39.69,-75.28,229
+08041,STANDARD,0,Jobstown,,,NJ,Burlington County,America/New_York,"609, 640",NA,US,40.03,-74.68,890
+08042,PO BOX,0,Juliustown,,,NJ,Burlington County,America/New_York,"609, 640",NA,US,40.02,-74.66,328
+08043,STANDARD,0,Voorhees,"Kirkwd Vrhes, Kirkwood","Echelon, Kirkwd Voorhs, Voorhees Kirkwood, Voorhees Township",NJ,Camden County,America/New_York,856,NA,US,39.84,-74.95,26950
+08045,STANDARD,0,Lawnside,,,NJ,Camden County,America/New_York,856,NA,US,39.87,-75.03,2520
+08046,STANDARD,0,Willingboro,,,NJ,Burlington County,America/New_York,"609, 640, 856",NA,US,40.02,-74.88,28840
+08048,STANDARD,0,Lumberton,"Lumberton Township, Lumberton Twp",,NJ,Burlington County,America/New_York,"609, 640",NA,US,39.96,-74.8,11630
+08049,STANDARD,0,Magnolia,,,NJ,Camden County,America/New_York,856,NA,US,39.85,-75.03,4720
+08050,STANDARD,0,Manahawkin,"Stafford Township, Stafford Twp","Beach Haven West, Cedar Bonnet Island",NJ,Ocean County,America/New_York,"609, 640",NA,US,39.69,-74.25,25900
+08051,STANDARD,0,Mantua,West Deptford,Mantua Heights,NJ,Gloucester County,America/New_York,856,NA,US,39.79,-75.18,9570
+08052,STANDARD,0,Maple Shade,,,NJ,Burlington County,America/New_York,856,NA,US,39.95,-74.99,16390
+08053,STANDARD,0,Marlton,Evesham,"Evesboro, Evesham Twp, Kresson, Marlton Lakes, North Marlton, Pine Grove",NJ,Burlington County,America/New_York,"609, 640, 856",NA,US,39.9,-74.92,44930
+08054,STANDARD,0,Mount Laurel,,"Masonville, Mount Laurel Township, Rancocas Woods",NJ,Burlington County,America/New_York,"609, 640, 856",NA,US,39.94,-74.9,42430
+08055,STANDARD,0,Medford,Medford Lakes,"Medford Lakes Boro, Medford Township",NJ,Burlington County,America/New_York,"609, 640, 856",NA,US,39.86,-74.82,29000
+08056,STANDARD,0,Mickleton,,,NJ,Gloucester County,America/New_York,856,NA,US,39.78,-75.25,5190
+08057,STANDARD,0,Moorestown,,Lenola,NJ,Burlington County,America/New_York,856,NA,US,39.97,-74.94,20770
+08059,STANDARD,0,Mount Ephraim,"W Colls Hgts, West Collingswood Heights",,NJ,Camden County,America/New_York,856,NA,US,39.88,-75.09,5160
+08060,STANDARD,0,Mount Holly,"Eastamptn Twp, Eastampton, Eastampton Township, Westampton","Mount Holly Township, Westampton Township",NJ,Burlington County,America/New_York,"609, 640, 856",NA,US,39.99,-74.78,23960
+08061,STANDARD,0,Mount Royal,,,NJ,Gloucester County,America/New_York,856,NA,US,39.8,-75.21,3550
+08062,STANDARD,0,Mullica Hill,"S Harrisn Twp, South Harrison Township","Harrison Township, S Harrison Twp",NJ,Gloucester County,America/New_York,856,NA,US,39.73,-75.22,16750
+08063,STANDARD,0,National Park,West Deptford,,NJ,Gloucester County,America/New_York,"215, 267, 445, 856",NA,US,39.86,-75.18,2690
+08064,PO BOX,0,New Lisbon,,,NJ,Burlington County,America/New_York,"609, 640",NA,US,39.94,-74.62,591
+08065,STANDARD,0,Palmyra,,,NJ,Burlington County,America/New_York,"215, 267, 445, 856",NA,US,40,-75.03,6340
+08066,STANDARD,0,Paulsboro,West Deptford,Billingsport,NJ,Gloucester County,America/New_York,"484, 610, 835, 856",NA,US,39.83,-75.24,6780
+08067,STANDARD,0,Pedricktown,,,NJ,Salem County,America/New_York,"302, 856",NA,US,39.73,-75.4,1720
+08068,STANDARD,0,Pemberton,,,NJ,Burlington County,America/New_York,"609, 640",NA,US,39.97,-74.68,5690
+08069,STANDARD,0,Penns Grove,Carneys Point,Carneys Point Township,NJ,Salem County,America/New_York,"302, 856",NA,US,39.72,-75.46,11010
+08070,STANDARD,0,Pennsville,,,NJ,Salem County,America/New_York,"302, 856",NA,US,39.65,-75.51,11300
+08071,STANDARD,0,Pitman,,,NJ,Gloucester County,America/New_York,856,NA,US,39.73,-75.13,8390
+08072,PO BOX,0,Quinton,,,NJ,Salem County,America/New_York,856,NA,US,39.54,-75.41,497
+08073,PO BOX,0,Rancocas,,,NJ,Burlington County,America/New_York,"609, 640",NA,US,40.01,-74.87,378
+08074,PO BOX,0,Richwood,,,NJ,Gloucester County,America/New_York,856,NA,US,39.72,-75.16,410
+08075,STANDARD,0,Riverside,"Delanco, Delran","Bridgeboro, Delanco Township, Delran Township, North Delran",NJ,Burlington County,America/New_York,"215, 267, 445, 609, 640, 856",NA,US,40.03,-74.95,26830
+08076,PO BOX,0,Riverton,,,NJ,Burlington County,America/New_York,856,NA,US,40.01,-75.01,0
+08077,STANDARD,0,Riverton,Cinnaminson,Cinnaminson Township,NJ,Burlington County,America/New_York,"215, 267, 445, 856",NA,US,40.01,-75.01,19010
+08078,STANDARD,0,Runnemede,,,NJ,Camden County,America/New_York,856,NA,US,39.85,-75.07,6980
+08079,STANDARD,0,Salem,Mannington,Mannington Township,NJ,Salem County,America/New_York,"302, 856",NA,US,39.56,-75.47,8550
+08080,STANDARD,0,Sewell,,"Barnsboro, Cross Keys, Hurffville",NJ,Gloucester County,America/New_York,856,NA,US,39.75,-75.09,36280
+08081,STANDARD,0,Sicklerville,Erial,,NJ,Camden County,America/New_York,"609, 640, 856",NA,US,39.73,-74.98,46880
+08083,STANDARD,0,Somerdale,Hi Nella,,NJ,Camden County,America/New_York,856,NA,US,39.84,-75.02,9030
+08084,STANDARD,0,Stratford,,,NJ,Camden County,America/New_York,856,NA,US,39.83,-75.02,6390
+08085,STANDARD,0,Swedesboro,"Logan Township, Logan Twp, Woolwich Township, Woolwich Twp","Auburn, Logan, Woolwich",NJ,Gloucester County,America/New_York,856,NA,US,39.74,-75.31,21200
+08086,STANDARD,0,Thorofare,West Deptford,,NJ,Gloucester County,America/New_York,"215, 267, 445, 484, 610, 835, 856",NA,US,39.85,-75.18,7450
+08087,STANDARD,0,Tuckerton,"Little Egg Harbor, Little Egg Harbor Twp, Ltl Egg Hbr, Mystic Islands, Mystic Islnds","Leh, Parkertown, Tuckerton Boro, West Tuckerton",NJ,Ocean County,America/New_York,"609, 640",NA,US,39.59,-74.32,22990
+08088,STANDARD,0,Vincentown,"Shamong, Southampton, Tabernacle","Indian Mills, Shamong Township, Southampton Twp, Tabernacle Twp",NJ,Burlington County,America/New_York,"609, 640, 856",NA,US,39.8,-74.62,22790
+08089,STANDARD,0,Waterford Works,"Chesilhurst, Waterford Wks",Waterford,NJ,Camden County,America/New_York,"609, 640, 856",NA,US,39.71,-74.81,3470
+08090,STANDARD,0,Wenonah,,Oak Valley,NJ,Gloucester County,America/New_York,856,NA,US,39.79,-75.14,8080
+08091,STANDARD,0,West Berlin,"Berlin Township, Berlin Twp",,NJ,Camden County,America/New_York,856,NA,US,39.81,-74.92,5310
+08092,STANDARD,0,West Creek,,"Cedar Run, Eagleswood Township, Mayetta, Staffordville",NJ,Ocean County,America/New_York,"609, 640",NA,US,39.65,-74.28,3560
+08093,STANDARD,0,Westville,West Deptford,"Verga, Westville Grove",NJ,Gloucester County,America/New_York,"215, 267, 445, 856",NA,US,39.86,-75.13,8370
+08094,STANDARD,0,Williamstown,,"Cecil, Collings Lakes",NJ,Gloucester County,America/New_York,"609, 640, 856",NA,US,39.68,-74.98,38160
+08095,PO BOX,0,Winslow,,,NJ,Camden County,America/New_York,"609, 640",NA,US,39.65,-74.86,351
+08096,STANDARD,0,Woodbury,"Blackwood Ter, Blackwood Terrace, Deptford, West Deptford","Almonesson, Deptford Township, Jericho",NJ,Gloucester County,America/New_York,856,NA,US,39.83,-75.15,32270
+08097,STANDARD,0,Woodbury Heights,"Deptford, Woodbury, Woodbury Hts",Woodbury Hgts,NJ,Gloucester County,America/New_York,856,NA,US,39.81,-75.15,3080
+08098,STANDARD,0,Woodstown,"Pilesgrove, Pilesgrove Township, Pilesgrv Twp",Sharptown,NJ,Salem County,America/New_York,856,NA,US,39.65,-75.32,8320
+08099,PO BOX,0,Bellmawr,,,NJ,Camden County,America/New_York,856,NA,US,39.86,-75.09,260
+08101,PO BOX,0,Camden,,,NJ,Camden County,America/New_York,856,NA,US,39.93,-75.1,742
+08102,STANDARD,0,Camden,,,NJ,Camden County,America/New_York,"215, 267, 445, 856",NA,US,39.95,-75.12,4930
+08103,STANDARD,0,Camden,,,NJ,Camden County,America/New_York,"215, 267, 445, 856",NA,US,39.94,-75.11,9100
+08104,STANDARD,0,Camden,"Haddon Township, Haddon Twp",South Camden,NJ,Camden County,America/New_York,"215, 267, 445, 856",NA,US,39.92,-75.11,17290
+08105,STANDARD,0,Camden,,East Camden,NJ,Camden County,America/New_York,856,NA,US,39.95,-75.09,22050
+08106,STANDARD,0,Audubon,,Audubon Park,NJ,Camden County,America/New_York,856,NA,US,39.89,-75.07,8660
+08107,STANDARD,0,Oaklyn,"Collingswood, Haddon Township, Haddon Twp, W Colls, West Collingswood, Woodlynne",,NJ,Camden County,America/New_York,856,NA,US,39.9,-75.08,11690
+08108,STANDARD,0,Collingswood,"Haddon Township, Haddon Twp, Westmont",,NJ,Camden County,America/New_York,856,NA,US,39.91,-75.07,16510
+08109,STANDARD,0,Merchantville,Pennsauken,,NJ,Camden County,America/New_York,856,NA,US,39.95,-75.05,20260
+08110,STANDARD,0,Pennsauken,Delair,,NJ,Camden County,America/New_York,"215, 267, 445, 856",NA,US,39.97,-75.06,18360
+08201,STANDARD,0,Absecon,,"Absecon City, Absecon Heights, Absecon Highlands, Galloway, Galloway Township, Pinehurst, Smithville",NJ,Atlantic County,America/New_York,"609, 640",NA,US,39.42,-74.49,9700
+08202,STANDARD,0,Avalon,,,NJ,Cape May County,America/New_York,"609, 640",NA,US,39.09,-74.73,1230
+08203,STANDARD,0,Brigantine,,Brigantine City,NJ,Atlantic County,America/New_York,"609, 640",NA,US,39.41,-74.36,6360
+08204,STANDARD,0,Cape May,"N Cape May, North Cape May, West Cape May","Cold Spring, Erma, Fishing Creek, Town Bank",NJ,Cape May County,America/New_York,"609, 640",NA,US,38.94,-74.9,14760
+08205,STANDARD,0,Absecon,"Galloway, Smithville",Galloway Township,NJ,Atlantic County,America/New_York,"609, 640",NA,US,39.48,-74.47,26040
+08210,STANDARD,0,Cape May Court House,Cape May Ch,"Burleigh, Clermont, Mayville, Swainton",NJ,Cape May County,America/New_York,"609, 640",NA,US,39.07,-74.82,15560
+08212,PO BOX,0,Cape May Point,Cape May Pt,,NJ,Cape May County,America/New_York,"609, 640",NA,US,38.93,-74.96,258
+08213,PO BOX,0,Cologne,,,NJ,Atlantic County,America/New_York,609,NA,US,39.51,-74.56,381
+08214,PO BOX,0,Dennisville,,North Dennis,NJ,Cape May County,America/New_York,609,NA,US,39.22,-74.85,484
+08215,STANDARD,0,Egg Harbor City,"Egg Harbor Cy, Egg Hbr City","Devonshire, Egg Harbor, Germania, Green Bank, Lower Bank, South Egg Harbor, Weekstown",NJ,Atlantic County,America/New_York,"609, 640",NA,US,39.56,-74.59,11940
+08217,PO BOX,0,Elwood,,,NJ,Atlantic County,America/New_York,"609, 640",NA,US,39.58,-74.72,314
+08218,PO BOX,0,Goshen,,,NJ,Cape May County,America/New_York,609,NA,US,39.11,-74.86,235
+08219,PO BOX,0,Green Creek,,,NJ,Cape May County,America/New_York,609,NA,US,39.04,-74.91,462
+08220,PO BOX,0,Leeds Point,,,NJ,Atlantic County,America/New_York,609,NA,US,39.49,-74.43,148
+08221,STANDARD,0,Linwood,,,NJ,Atlantic County,America/New_York,"609, 640",NA,US,39.34,-74.57,6930
+08223,STANDARD,0,Marmora,,"Beesleys Point, Palermo",NJ,Cape May County,America/New_York,"609, 640",NA,US,39.26,-74.66,4080
+08224,PO BOX,0,New Gretna,,,NJ,Burlington County,America/New_York,"609, 640",NA,US,39.6,-74.47,714
+08225,STANDARD,0,Northfield,,,NJ,Atlantic County,America/New_York,"609, 640",NA,US,39.37,-74.55,8280
+08226,STANDARD,0,Ocean City,,,NJ,Cape May County,America/New_York,"609, 640",NA,US,39.26,-74.6,9780
+08230,STANDARD,0,Ocean View,Upper Twp,"Palermo, Seaville",NJ,Cape May County,America/New_York,"609, 640",NA,US,39.2,-74.71,5860
+08231,PO BOX,0,Oceanville,,,NJ,Atlantic County,America/New_York,609,NA,US,39.48,-74.47,259
+08232,STANDARD,0,Pleasantville,Mckee City,"Bargaintown, Egg Harbor Township, Egg Harbor Twp, Egg Hbr Twp, Farmington, West Atlantic City",NJ,Atlantic County,America/New_York,"609, 640",NA,US,39.39,-74.51,17870
+08234,STANDARD,0,Egg Harbor Township,"Egg Harbor Twp, Egg Hbr Twp","Bargaintown, Mckee City, Steelmanville",NJ,Atlantic County,America/New_York,"609, 640",NA,US,39.41,-74.58,44440
+08240,PO BOX,0,Pomona,,,NJ,Atlantic County,America/New_York,"609, 640",NA,US,39.49,-74.53,780
+08241,STANDARD,0,Port Republic,,,NJ,Atlantic County,America/New_York,"609, 640",NA,US,39.53,-74.48,1090
+08242,STANDARD,0,Rio Grande,,,NJ,Cape May County,America/New_York,"609, 640",NA,US,39.02,-74.87,3810
+08243,STANDARD,0,Sea Isle City,"Townsend Inlt, Townsends Inlet",,NJ,Cape May County,America/New_York,"609, 640",NA,US,39.15,-74.69,1760
+08244,STANDARD,0,Somers Point,,,NJ,Atlantic County,America/New_York,"609, 640",NA,US,39.31,-74.6,8680
+08245,PO BOX,0,South Dennis,,,NJ,Cape May County,America/New_York,"609, 640",NA,US,39.18,-74.82,182
+08246,PO BOX,0,South Seaville,S Seaville,,NJ,Cape May County,America/New_York,"609, 640",NA,US,39.18,-74.77,305
+08247,STANDARD,0,Stone Harbor,,,NJ,Cape May County,America/New_York,"609, 640",NA,US,39.04,-74.76,730
+08248,PO BOX,0,Strathmere,,,NJ,Cape May County,America/New_York,"609, 640",NA,US,39.19,-74.66,144
+08250,PO BOX,0,Tuckahoe,,,NJ,Cape May County,America/New_York,609,NA,US,39.28,-74.78,536
+08251,STANDARD,0,Villas,Del Haven,Miami Beach,NJ,Cape May County,America/New_York,"609, 640",NA,US,39.01,-74.93,8030
+08252,PO BOX,0,Whitesboro,,,NJ,Cape May County,America/New_York,609,NA,US,39.04,-74.86,410
+08260,STANDARD,0,Wildwood,"N Wildwood, North Wildwood, West Wildwood, Wildwood Crest, Wildwood Crst","Anglesea, Grassy Sound, Shaw Crest, Wildwood City",NJ,Cape May County,America/New_York,"609, 640",NA,US,38.98,-74.82,11930
+08270,STANDARD,0,Woodbine,"Corbin City, Dennis Twp","Belleplain, Eldora, Petersburg, Steelmantown",NJ,Cape May County,America/New_York,"609, 640, 856",NA,US,39.22,-74.8,6740
+08302,STANDARD,0,Bridgeton,Deerfield Twp,"Fairfield Twp, Stow Creek Twp, Upper Deerfield Twp",NJ,Cumberland County,America/New_York,856,NA,US,39.42,-75.22,36900
+08310,STANDARD,0,Buena,,Buena Vista Township,NJ,Atlantic County,America/New_York,"609, 640, 856",NA,US,39.53,-74.9,1460
+08311,STANDARD,0,Cedarville,,,NJ,Cumberland County,America/New_York,856,NA,US,39.32,-75.2,1830
+08312,STANDARD,0,Clayton,,,NJ,Gloucester County,America/New_York,856,NA,US,39.65,-75.08,7450
+08313,PO BOX,0,Deerfield Street,Deerfield St,Deerfield,NJ,Cumberland County,America/New_York,856,NA,US,39.49,-75.21,151
+08314,STANDARD,0,Delmont,,,NJ,Cumberland County,America/New_York,"609, 640, 856",NA,US,39.22,-74.94,210
+08315,PO BOX,0,Dividing Creek,Dividing Crk,,NJ,Cumberland County,America/New_York,856,NA,US,39.22,-75.13,295
+08316,PO BOX,0,Dorchester,,,NJ,Cumberland County,America/New_York,"609, 640, 856",NA,US,39.27,-74.95,554
+08317,STANDARD,0,Dorothy,,,NJ,Atlantic County,America/New_York,"609, 640, 856",NA,US,39.4,-74.82,1060
+08318,STANDARD,0,Elmer,Pittsgrove,"Centerton, Daretown, Pittsgrov Twp, Pittsgrove Township",NJ,Salem County,America/New_York,856,NA,US,39.59,-75.17,11020
+08319,STANDARD,0,Estell Manor,,,NJ,Atlantic County,America/New_York,"609, 640, 856",NA,US,39.37,-74.81,1200
+08320,PO BOX,0,Fairton,,,NJ,Cumberland County,America/New_York,856,NA,US,39.39,-75.16,413
+08321,PO BOX,0,Fortescue,,,NJ,Cumberland County,America/New_York,856,NA,US,39.22,-75.13,234
+08322,STANDARD,0,Franklinville,,,NJ,Gloucester County,America/New_York,856,NA,US,39.61,-75.02,9730
+08323,STANDARD,0,Greenwich,,Greenwich Township,NJ,Cumberland County,America/New_York,856,NA,US,39.39,-75.36,710
+08324,STANDARD,0,Heislerville,,Thompson Beach,NJ,Cumberland County,America/New_York,856,NA,US,39.24,-74.99,360
+08326,STANDARD,0,Landisville,,,NJ,Atlantic County,America/New_York,"609, 640, 856",NA,US,39.52,-74.93,1480
+08327,STANDARD,0,Leesburg,,,NJ,Cumberland County,America/New_York,"609, 640, 856",NA,US,39.25,-74.96,670
+08328,STANDARD,0,Malaga,,,NJ,Gloucester County,America/New_York,856,NA,US,39.57,-75.06,1170
+08329,PO BOX,0,Mauricetown,,,NJ,Cumberland County,America/New_York,856,NA,US,39.29,-75.01,283
+08330,STANDARD,0,Mays Landing,,"Belcoville, English Creek, Scullville, Weymouth",NJ,Atlantic County,America/New_York,"609, 640, 856",NA,US,39.45,-74.72,26980
+08332,STANDARD,0,Millville,,"Carmel, Laurel Lake",NJ,Cumberland County,America/New_York,"609, 640, 856",NA,US,39.39,-75.05,30320
+08340,STANDARD,0,Milmay,,,NJ,Atlantic County,America/New_York,"609, 640, 856",NA,US,39.44,-74.86,750
+08341,STANDARD,0,Minotola,,,NJ,Atlantic County,America/New_York,856,NA,US,39.52,-74.96,1410
+08342,PO BOX,0,Mizpah,,,NJ,Atlantic County,America/New_York,"609, 640",NA,US,39.46,-74.72,322
+08343,STANDARD,0,Monroeville,,,NJ,Gloucester County,America/New_York,856,NA,US,39.64,-75.16,4360
+08344,STANDARD,0,Newfield,,Willow Grove,NJ,Gloucester County,America/New_York,"609, 640, 856",NA,US,39.54,-75.01,5500
+08345,STANDARD,0,Newport,,Gandys Beach,NJ,Cumberland County,America/New_York,856,NA,US,39.28,-75.16,630
+08346,STANDARD,0,Newtonville,,,NJ,Atlantic County,America/New_York,"609, 640, 856",NA,US,39.56,-74.85,620
+08347,PO BOX,0,Norma,,,NJ,Salem County,America/New_York,856,NA,US,39.54,-75.13,425
+08348,STANDARD,0,Port Elizabeth,Prt Elizabeth,,NJ,Cumberland County,America/New_York,856,NA,US,39.31,-74.97,240
+08349,STANDARD,0,Port Norris,,Bivalve,NJ,Cumberland County,America/New_York,856,NA,US,39.24,-75.04,1470
+08350,STANDARD,0,Richland,,,NJ,Atlantic County,America/New_York,"609, 640, 856",NA,US,39.49,-74.88,640
+08352,PO BOX,0,Rosenhayn,,,NJ,Cumberland County,America/New_York,856,NA,US,39.48,-75.13,1083
+08353,STANDARD,0,Shiloh,,,NJ,Cumberland County,America/New_York,856,NA,US,39.46,-75.29,470
+08360,STANDARD,0,Vineland,,"East Vineland, South Vineland",NJ,Cumberland County,America/New_York,856,NA,US,39.5,-75.01,37380
+08361,STANDARD,0,Vineland,"S Vineland, South Vineland",,NJ,Cumberland County,America/New_York,856,NA,US,39.46,-74.99,16970
+08362,PO BOX,0,Vineland,,,NJ,Cumberland County,America/New_York,856,NA,US,39.46,-74.99,1470
+08401,STANDARD,0,Atlantic City,,,NJ,Atlantic County,America/New_York,"609, 640",NA,US,39.36,-74.42,28480
+08402,STANDARD,0,Margate City,,Margate,NJ,Atlantic County,America/New_York,"609, 640",NA,US,39.33,-74.5,4730
+08403,STANDARD,0,Longport,,,NJ,Atlantic County,America/New_York,"609, 640",NA,US,39.32,-74.54,780
+08404,PO BOX,0,Atlantic City,,,NJ,Atlantic County,America/New_York,609,NA,US,39.36,-74.42,1401
+08405,UNIQUE,0,Atlantic City,,Nat Aviation Fac Exp Ctr,NJ,Atlantic County,America/New_York,609,NA,US,39.36,-74.42,0
+08406,STANDARD,0,Ventnor City,,"Ventnor, Ventnor Heights",NJ,Atlantic County,America/New_York,"609, 640",NA,US,39.34,-74.48,7400
+08501,STANDARD,0,Allentown,,Upper Freehold,NJ,Monmouth County,America/New_York,"609, 640, 732, 848",NA,US,40.17,-74.58,6480
+08502,STANDARD,0,Belle Mead,,Montgomery,NJ,Somerset County,America/New_York,"609, 640, 908",NA,US,40.46,-74.64,11970
+08504,PO BOX,0,Blawenburg,,,NJ,Somerset County,America/New_York,908,NA,US,40.4,-74.7,102
+08505,STANDARD,0,Bordentown,Fieldsboro,,NJ,Burlington County,America/New_York,"215, 267, 445, 609, 640",NA,US,40.14,-74.7,17190
+08510,STANDARD,0,Millstone Township,"Clarksburg, Millstone Twp",Millstone,NJ,Monmouth County,America/New_York,"609, 640, 732, 848",NA,US,40.19,-74.42,4920
+08511,STANDARD,0,Cookstown,,,NJ,Burlington County,America/New_York,"609, 640",NA,US,40.04,-74.55,920
+08512,STANDARD,0,Cranbury,East Windsor,E Windsor,NJ,Mercer County,America/New_York,"609, 640, 732, 848",NA,US,40.31,-74.51,11540
+08514,STANDARD,0,Cream Ridge,,"Creamridge, Upper Freehold Township",NJ,Monmouth County,America/New_York,"609, 640, 732, 848",NA,US,40.14,-74.49,4480
+08515,STANDARD,0,Chesterfield,Crosswicks,Chesterfield Township,NJ,Burlington County,America/New_York,"609, 640",NA,US,40.15,-74.66,6510
+08518,STANDARD,0,Florence,,,NJ,Burlington County,America/New_York,"215, 267, 445, 609, 640",NA,US,40.11,-74.8,5470
+08520,STANDARD,0,Hightstown,East Windsor,E Windsor,NJ,Mercer County,America/New_York,"609, 640, 732, 848",NA,US,40.26,-74.52,27740
+08525,STANDARD,0,Hopewell,,"Hopewell Township, Hopewell Twp",NJ,Mercer County,America/New_York,"609, 640, 908",NA,US,40.38,-74.76,4480
+08526,PO BOX,0,Imlaystown,,,NJ,Monmouth County,America/New_York,732,NA,US,40.16,-74.49,31
+08527,STANDARD,0,Jackson,,"Jackson Township, Jackson Twp",NJ,Ocean County,America/New_York,"609, 640, 732, 848",NA,US,40.1,-74.35,56320
+08528,STANDARD,0,Kingston,,,NJ,Somerset County,America/New_York,"609, 640, 732, 848",NA,US,40.39,-74.62,390
+08530,STANDARD,0,Lambertville,,West Amwell,NJ,Hunterdon County,America/New_York,"215, 267, 445, 609, 640, 908",NA,US,40.36,-74.94,6610
+08533,STANDARD,0,New Egypt,,"Plumsted, Plumsted Township, Plumsted Twp",NJ,Ocean County,America/New_York,"609, 640, 732, 848",NA,US,40.06,-74.53,7000
+08534,STANDARD,0,Pennington,,,NJ,Mercer County,America/New_York,"609, 640",NA,US,40.32,-74.79,13020
+08535,STANDARD,0,Millstone Township,"Millstone Twp, Perrineville",Millstone,NJ,Monmouth County,America/New_York,"609, 640, 732, 848",NA,US,40.21,-74.44,5230
+08536,STANDARD,0,Plainsboro,,,NJ,Middlesex County,America/New_York,"609, 640, 732, 848",NA,US,40.33,-74.58,18590
+08540,STANDARD,0,Princeton,,"Princeton Township, Princeton Twp",NJ,Mercer County,America/New_York,"609, 640, 732, 848, 908",NA,US,40.35,-74.65,44200
+08541,UNIQUE,0,Princeton,,Educational Testing Service,NJ,Mercer County,America/New_York,609,NA,US,40.35,-74.65,0
+08542,STANDARD,0,Princeton,,,NJ,Mercer County,America/New_York,"609, 640",NA,US,40.35,-74.66,2790
+08543,PO BOX,0,Princeton,,,NJ,Mercer County,America/New_York,609,NA,US,40.35,-74.65,403
+08544,UNIQUE,0,Princeton,,Princeton University,NJ,Mercer County,America/New_York,"609, 640",NA,US,40.35,-74.66,806
+08550,STANDARD,0,Princeton Junction,"Princeton Jct, West Windsor","W Windsor, W Windsor Township, West Win Tow",NJ,Mercer County,America/New_York,"609, 640",NA,US,40.28,-74.61,20650
+08551,STANDARD,0,Ringoes,,"East Amwell, East Amwell Township, East Amwell Twp",NJ,Hunterdon County,America/New_York,"609, 640, 908",NA,US,40.44,-74.82,5420
+08553,STANDARD,0,Rocky Hill,,,NJ,Somerset County,America/New_York,"609, 640, 908",NA,US,40.4,-74.63,720
+08554,STANDARD,0,Roebling,,,NJ,Burlington County,America/New_York,"215, 267, 445, 609, 640",NA,US,40.12,-74.78,3510
+08555,PO BOX,0,Roosevelt,,,NJ,Monmouth County,America/New_York,"609, 640, 732, 848",NA,US,40.22,-74.47,880
+08556,STANDARD,0,Rosemont,,,NJ,Hunterdon County,America/New_York,908,NA,US,40.42,-74.99,158
+08557,PO BOX,0,Sergeantsville,Sergeantsvlle,,NJ,Hunterdon County,America/New_York,908,NA,US,40.45,-74.94,288
+08558,STANDARD,0,Skillman,,Montgomery,NJ,Somerset County,America/New_York,"609, 640, 908",NA,US,40.41,-74.7,8100
+08559,STANDARD,0,Stockton,,,NJ,Hunterdon County,America/New_York,"215, 267, 445, 484, 609, 610, 640, 835, 908",NA,US,40.4,-74.97,4460
+08560,STANDARD,0,Titusville,Ewing,,NJ,Mercer County,America/New_York,"215, 267, 445, 609, 640",NA,US,40.31,-74.86,3380
+08561,PO BOX,0,Windsor,,,NJ,Mercer County,America/New_York,"609, 640",NA,US,40.25,-74.58,258
+08562,STANDARD,0,Wrightstown,,"Jacobstown, North Hanover",NJ,Burlington County,America/New_York,"609, 640",NA,US,40.06,-74.59,4480
+08601,PO BOX,0,Trenton,,,NJ,Mercer County,America/New_York,609,NA,US,40.22,-74.76,76
+08602,PO BOX,0,Trenton,,,NJ,Mercer County,America/New_York,609,NA,US,40.22,-74.76,113
+08603,PO BOX,0,Trenton,,,NJ,Mercer County,America/New_York,609,NA,US,40.22,-74.76,78
+08604,PO BOX,0,Trenton,,,NJ,Mercer County,America/New_York,609,NA,US,40.22,-74.76,125
+08605,PO BOX,0,Trenton,,,NJ,Mercer County,America/New_York,609,NA,US,40.22,-74.76,84
+08606,PO BOX,0,Trenton,,,NJ,Mercer County,America/New_York,609,NA,US,40.22,-74.76,90
+08607,PO BOX,0,Trenton,,,NJ,Mercer County,America/New_York,609,NA,US,40.22,-74.76,993
+08608,STANDARD,0,Trenton,,,NJ,Mercer County,America/New_York,"215, 267, 445, 609, 640",NA,US,40.22,-74.76,690
+08609,STANDARD,0,Trenton,Hamilton,,NJ,Mercer County,America/New_York,"609, 640",NA,US,40.23,-74.74,11030
+08610,STANDARD,0,Trenton,Hamilton,"Hamilton Township, Hamilton Twp",NJ,Mercer County,America/New_York,"609, 640",NA,US,40.19,-74.72,29890
+08611,STANDARD,0,Trenton,Hamilton,"Hamilton Township, Hamilton Twp",NJ,Mercer County,America/New_York,"215, 267, 445, 609, 640",NA,US,40.18,-74.74,20600
+08618,STANDARD,0,Trenton,Ewing,"Ewing Township, Ewing Twp",NJ,Mercer County,America/New_York,"215, 267, 445, 609, 640",NA,US,40.25,-74.79,26990
+08619,STANDARD,0,Trenton,"Hamilton, Mercerville","Hamilton Township, Hamilton Twp",NJ,Mercer County,America/New_York,"609, 640",NA,US,40.24,-74.7,21330
+08620,STANDARD,0,Trenton,Hamilton,"Groveville, Hamilton Township, Hamilton Twp, Yardville",NJ,Mercer County,America/New_York,"609, 640",NA,US,40.17,-74.65,11250
+08625,PO BOX,0,Trenton,,,NJ,Mercer County,America/New_York,609,NA,US,40.22,-74.76,679
+08628,STANDARD,0,Trenton,"Ewing, West Trenton","Ewing Township, Ewing Twp",NJ,Mercer County,America/New_York,"215, 267, 445, 609, 640",NA,US,40.26,-74.83,9320
+08629,STANDARD,0,Trenton,Hamilton,"Hamilton Township, Hamilton Twp",NJ,Mercer County,America/New_York,"609, 640",NA,US,40.22,-74.73,11600
+08638,STANDARD,0,Trenton,Ewing,"Ewing Township, Ewing Twp",NJ,Mercer County,America/New_York,"609, 640",NA,US,40.25,-74.76,19740
+08640,STANDARD,0,Joint Base Mdl,"Fort Dix, Jb Mdl",Ft Dix,NJ,Burlington County,America/New_York,"609, 640",NA,US,40,-74.59,2540
+08641,STANDARD,0,Joint Base Mdl,"Jb Mdl, Mc Guire AFB, Trenton",Mc Guire Air Force Base,NJ,Burlington County,America/New_York,"609, 640",NA,US,40.02,-74.59,4100
+08644,STANDARD,1,Trenton,Hamilton,,NJ,,America/New_York,"609, 640",NA,US,40.22,-74.76,0
+08645,UNIQUE,0,Trenton,,"Nj Income Tax, State Income Tax",NJ,Mercer County,America/New_York,609,NA,US,40.22,-74.76,0
+08646,UNIQUE,0,Trenton,,"Division Of Revenue, Nj Taxation Dept",NJ,Mercer County,America/New_York,609,NA,US,40.22,-74.76,0
+08647,UNIQUE,0,Trenton,,Nj Income Tax,NJ,Mercer County,America/New_York,609,NA,US,40.22,-74.76,0
+08648,STANDARD,0,Lawrence Township,"Lawrence, Lawrence Twp, Lawrenceville, Trenton",,NJ,Mercer County,America/New_York,"609, 640",NA,US,40.28,-74.72,27720
+08650,PO BOX,0,Trenton,Hamilton,,NJ,Mercer County,America/New_York,609,NA,US,40.22,-74.76,390
+08666,UNIQUE,0,Trenton,,Nj Motor Vehicles,NJ,Mercer County,America/New_York,609,NA,US,40.22,-74.76,0
+08690,STANDARD,0,Trenton,"Hamilton, Hamilton Sq, Hamilton Square","Hamilton Township, Hamilton Twp",NJ,Mercer County,America/New_York,"609, 640",NA,US,40.22,-74.66,18750
+08691,STANDARD,0,Robbinsville,"Hamilton, Trenton","Hamilton Township, Hamilton Twp, Uppr Free Twp",NJ,Mercer County,America/New_York,"609, 640, 732, 848",NA,US,40.21,-74.59,16440
+08695,UNIQUE,0,Trenton,,"Division Of Revenue, Nj Taxation Dept",NJ,Mercer County,America/New_York,609,NA,US,40.22,-74.76,0
+08701,STANDARD,0,Lakewood,,,NJ,Ocean County,America/New_York,"732, 848",NA,US,40.09,-74.21,126230
+08720,PO BOX,0,Allenwood,,,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.13,-74.09,1077
+08721,STANDARD,0,Bayville,,"Berkeley Township, Berkeley Twp",NJ,Ocean County,America/New_York,"609, 640, 732, 848",NA,US,39.91,-74.21,20700
+08722,STANDARD,0,Beachwood,,,NJ,Ocean County,America/New_York,"732, 848",NA,US,39.92,-74.2,10500
+08723,STANDARD,0,Brick,Osbornville,Bricktown,NJ,Ocean County,America/New_York,"732, 848",NA,US,40.04,-74.11,29470
+08724,STANDARD,0,Brick,Wall Township,"Bricktown, Wall Twp",NJ,Ocean County,America/New_York,"732, 848",NA,US,40.06,-74.11,38000
+08730,STANDARD,0,Brielle,,,NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.1,-74.06,5070
+08731,STANDARD,0,Forked River,,Lacey,NJ,Ocean County,America/New_York,"609, 640, 732, 848",NA,US,39.84,-74.19,20140
+08732,PO BOX,0,Island Heights,Island Hgts,,NJ,Ocean County,America/New_York,"732, 848",NA,US,39.94,-74.14,1648
+08733,STANDARD,0,Lakehurst,"Jb Mdl, Joint Base Mdl, Lakehurst Nae, Lakehurst Naec","Manchester, Manchester Township, Manchester Twp",NJ,Ocean County,America/New_York,"609, 640, 732, 848",NA,US,40.01,-74.32,2470
+08734,STANDARD,0,Lanoka Harbor,,Lacey Township,NJ,Ocean County,America/New_York,"609, 640, 732, 848",NA,US,39.86,-74.16,7150
+08735,STANDARD,0,Lavallette,,,NJ,Ocean County,America/New_York,"732, 848",NA,US,39.98,-74.07,2950
+08736,STANDARD,0,Manasquan,,"Wall Township, Wall Twp",NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.11,-74.03,12270
+08738,STANDARD,0,Mantoloking,,,NJ,Ocean County,America/New_York,"732, 848",NA,US,40.02,-74.06,920
+08739,PO BOX,0,Normandy Beach,Normandy Bch,,NJ,Ocean County,America/New_York,"732, 848",NA,US,40,-74.06,494
+08740,PO BOX,0,Ocean Gate,,,NJ,Ocean County,America/New_York,"732, 848",NA,US,39.93,-74.13,1904
+08741,STANDARD,0,Pine Beach,,,NJ,Ocean County,America/New_York,"732, 848",NA,US,39.93,-74.17,2670
+08742,STANDARD,0,Point Pleasant Beach,"Bay Head, Point Pleasant Boro, Pt Pleas Bch, Pt Pleasant, Pt Pleasant Beach",Point Pleasant,NJ,Ocean County,America/New_York,"732, 848",NA,US,40.09,-74.04,23550
+08750,STANDARD,0,Sea Girt,,"Wall Township, Wall Twp",NJ,Monmouth County,America/New_York,"732, 848",NA,US,40.12,-74.03,3530
+08751,STANDARD,0,Seaside Heights,Seaside Hgts,"Ortley Beach, Pelican Island",NJ,Ocean County,America/New_York,"732, 848",NA,US,39.94,-74.07,3180
+08752,STANDARD,0,Seaside Park,,"S Seaside Pk, South Seaside Park",NJ,Ocean County,America/New_York,"609, 640, 732, 848",NA,US,39.79,-74.09,1970
+08753,STANDARD,0,Toms River,,"Berkeley, Dover Township, Dover Twp",NJ,Ocean County,America/New_York,"732, 848",NA,US,39.95,-74.18,59090
+08754,PO BOX,0,Toms River,,,NJ,Ocean County,America/New_York,732,NA,US,39.95,-74.18,743
+08755,STANDARD,0,Toms River,,,NJ,Ocean County,America/New_York,"732, 848",NA,US,40.01,-74.22,25770
+08756,PO BOX,0,Toms River,,,NJ,Ocean County,America/New_York,732,NA,US,39.95,-74.18,93
+08757,STANDARD,0,Toms River,"Berkeley, Manchester","Berkeley Township, Berkeley Twp, S Toms River, South Toms River",NJ,Ocean County,America/New_York,"732, 848",NA,US,39.94,-74.25,30320
+08758,STANDARD,0,Waretown,,,NJ,Ocean County,America/New_York,"609, 640",NA,US,39.78,-74.19,7580
+08759,STANDARD,0,Manchester Township,"Lakehurst, Manchester, Manchester Tw, Whiting",,NJ,Ocean County,America/New_York,"609, 640, 732, 848",NA,US,39.93,-74.39,28780
+08801,STANDARD,0,Annandale,,,NJ,Hunterdon County,America/New_York,908,NA,US,40.62,-74.89,7260
+08802,STANDARD,0,Asbury,,,NJ,Hunterdon County,America/New_York,908,NA,US,40.67,-75.02,3800
+08803,PO BOX,0,Baptistown,,,NJ,Hunterdon County,America/New_York,908,NA,US,40.49,-75,158
+08804,STANDARD,0,Bloomsbury,,,NJ,Hunterdon County,America/New_York,908,NA,US,40.65,-75.08,2860
+08805,STANDARD,0,Bound Brook,,Bound Brk,NJ,Somerset County,America/New_York,"732, 848",NA,US,40.56,-74.53,12210
+08807,STANDARD,0,Bridgewater,,,NJ,Somerset County,America/New_York,"732, 848, 908",NA,US,40.59,-74.62,38070
+08808,PO BOX,0,Broadway,,,NJ,Warren County,America/New_York,908,NA,US,40.73,-75.05,271
+08809,STANDARD,0,Clinton,,,NJ,Hunterdon County,America/New_York,908,NA,US,40.63,-74.91,5260
+08810,STANDARD,0,Dayton,,South Brunswick,NJ,Middlesex County,America/New_York,"609, 640, 732, 848",NA,US,40.38,-74.51,8090
+08812,STANDARD,0,Dunellen,Green Brook,,NJ,Middlesex County,America/New_York,"732, 848, 908",NA,US,40.6,-74.48,14090
+08816,STANDARD,0,East Brunswick,E Brunswick,,NJ,Middlesex County,America/New_York,"732, 848",NA,US,40.42,-74.41,47910
+08817,STANDARD,0,Edison,,,NJ,Middlesex County,America/New_York,"732, 848, 908",NA,US,40.51,-74.39,43880
+08818,PO BOX,0,Edison,,,NJ,Middlesex County,America/New_York,732,NA,US,40.52,-74.36,781
+08820,STANDARD,0,Edison,,,NJ,Middlesex County,America/New_York,"732, 848, 908",NA,US,40.58,-74.37,39830
+08821,PO BOX,0,Flagtown,,,NJ,Somerset County,America/New_York,908,NA,US,40.52,-74.69,497
+08822,STANDARD,0,Flemington,,,NJ,Hunterdon County,America/New_York,"609, 640, 908",NA,US,40.5,-74.86,31530
+08823,STANDARD,0,Franklin Park,,,NJ,Somerset County,America/New_York,"732, 848, 908",NA,US,40.44,-74.54,8840
+08824,STANDARD,0,Kendall Park,,,NJ,Middlesex County,America/New_York,"732, 848",NA,US,40.42,-74.55,13190
+08825,STANDARD,0,Frenchtown,,,NJ,Hunterdon County,America/New_York,"484, 610, 835, 908",NA,US,40.52,-75.05,4190
+08826,STANDARD,0,Glen Gardner,,,NJ,Hunterdon County,America/New_York,908,NA,US,40.69,-74.94,4960
+08827,STANDARD,0,Hampton,,,NJ,Hunterdon County,America/New_York,908,NA,US,40.7,-74.96,4420
+08828,STANDARD,0,Helmetta,,,NJ,Middlesex County,America/New_York,"732, 848",NA,US,40.38,-74.42,2260
+08829,STANDARD,0,High Bridge,,,NJ,Hunterdon County,America/New_York,908,NA,US,40.66,-74.89,3370
+08830,STANDARD,0,Iselin,,,NJ,Middlesex County,America/New_York,"732, 848",NA,US,40.57,-74.31,18860
+08831,STANDARD,0,Monroe Township,"Jamesburg, Monroe, Monroe Twp",,NJ,Middlesex County,America/New_York,"609, 640, 732, 848",NA,US,40.34,-74.44,56690
+08832,STANDARD,0,Keasbey,,,NJ,Middlesex County,America/New_York,"732, 848",NA,US,40.51,-74.31,2760
+08833,STANDARD,0,Lebanon,,,NJ,Hunterdon County,America/New_York,908,NA,US,40.64,-74.83,8600
+08834,PO BOX,0,Little York,,,NJ,Hunterdon County,America/New_York,908,NA,US,40.6,-75.05,19
+08835,STANDARD,0,Manville,,,NJ,Somerset County,America/New_York,"732, 848, 908",NA,US,40.54,-74.58,9930
+08836,STANDARD,0,Martinsville,,,NJ,Somerset County,America/New_York,"732, 848, 908",NA,US,40.6,-74.56,3880
+08837,STANDARD,0,Edison,,Menlo Park,NJ,Middlesex County,America/New_York,"732, 848",NA,US,40.52,-74.36,15590
+08840,STANDARD,0,Metuchen,,,NJ,Middlesex County,America/New_York,"732, 848",NA,US,40.54,-74.36,17490
+08844,STANDARD,0,Hillsborough,,Millstone,NJ,Somerset County,America/New_York,"609, 640, 732, 848, 908",NA,US,40.47,-74.62,42600
+08846,STANDARD,0,Middlesex,,,NJ,Middlesex County,America/New_York,"732, 848",NA,US,40.57,-74.5,13800
+08848,STANDARD,0,Milford,,,NJ,Hunterdon County,America/New_York,"484, 610, 835, 908",NA,US,40.56,-75.09,7680
+08850,STANDARD,0,Milltown,,,NJ,Middlesex County,America/New_York,"732, 848",NA,US,40.45,-74.43,8280
+08852,STANDARD,0,Monmouth Junction,Monmouth Jct,,NJ,Middlesex County,America/New_York,"609, 640, 732, 848",NA,US,40.38,-74.54,18980
+08853,STANDARD,0,Neshanic Station,"Branchburg, Neshanic Sta",,NJ,Somerset County,America/New_York,908,NA,US,40.53,-74.74,5100
+08854,STANDARD,0,Piscataway,,,NJ,Middlesex County,America/New_York,"732, 848, 908",NA,US,40.51,-74.45,49220
+08855,PO BOX,0,Piscataway,,,NJ,Middlesex County,America/New_York,732,NA,US,40.51,-74.45,496
+08857,STANDARD,0,Old Bridge,,,NJ,Middlesex County,America/New_York,"732, 848",NA,US,40.39,-74.33,38550
+08858,PO BOX,0,Oldwick,,,NJ,Hunterdon County,America/New_York,908,NA,US,40.68,-74.74,761
+08859,STANDARD,0,Parlin,,,NJ,Middlesex County,America/New_York,"732, 848",NA,US,40.46,-74.3,22190
+08861,STANDARD,0,Perth Amboy,Hopelawn,,NJ,Middlesex County,America/New_York,"347, 718, 732, 848, 917, 929",NA,US,40.52,-74.27,52340
+08862,PO BOX,0,Perth Amboy,,,NJ,Middlesex County,America/New_York,732,NA,US,40.52,-74.27,1833
+08863,STANDARD,0,Fords,Perth Amboy,,NJ,Middlesex County,America/New_York,"732, 848",NA,US,40.54,-74.31,11910
+08865,STANDARD,0,Phillipsburg,Alpha,"Delaware Park, Harmony Township, Lopatcong",NJ,Warren County,America/New_York,"484, 610, 835, 908",NA,US,40.68,-75.18,27480
+08867,STANDARD,0,Pittstown,,,NJ,Hunterdon County,America/New_York,908,NA,US,40.57,-74.96,5200
+08868,PO BOX,0,Quakertown,,,NJ,Hunterdon County,America/New_York,908,NA,US,40.55,-74.94,129
+08869,STANDARD,0,Raritan,,,NJ,Somerset County,America/New_York,908,NA,US,40.57,-74.64,7640
+08870,PO BOX,0,Readington,,,NJ,Hunterdon County,America/New_York,908,NA,US,40.57,-74.73,74
+08871,PO BOX,0,Sayreville,,,NJ,Middlesex County,America/New_York,732,NA,US,40.46,-74.32,115
+08872,STANDARD,0,Sayreville,,,NJ,Middlesex County,America/New_York,"732, 848",NA,US,40.44,-74.36,18800
+08873,STANDARD,0,Somerset,,"East Millstone, Franklin Twp, Middlebush, Zarepath",NJ,Somerset County,America/New_York,"732, 848, 908",NA,US,40.49,-74.48,51870
+08875,PO BOX,0,Somerset,"E Millstone, East Millstone",,NJ,Somerset County,America/New_York,732,NA,US,40.49,-74.48,735
+08876,STANDARD,0,Somerville,"Branchburg, North Branch","Finderne, South Branch",NJ,Somerset County,America/New_York,908,NA,US,40.57,-74.61,21980
+08879,STANDARD,0,South Amboy,"Laurence Harbor, Laurence Hbr",Morgan,NJ,Middlesex County,America/New_York,"732, 848",NA,US,40.47,-74.29,20650
+08880,STANDARD,0,South Bound Brook,S Bound Brook,,NJ,Somerset County,America/New_York,"732, 848",NA,US,40.55,-74.52,4380
+08882,STANDARD,0,South River,,,NJ,Middlesex County,America/New_York,"732, 848",NA,US,40.44,-74.37,14730
+08884,STANDARD,0,Spotswood,,,NJ,Middlesex County,America/New_York,"732, 848",NA,US,40.39,-74.39,7610
+08885,PO BOX,0,Stanton,,,NJ,Hunterdon County,America/New_York,908,NA,US,40.58,-74.81,198
+08886,STANDARD,0,Stewartsville,,,NJ,Warren County,America/New_York,908,NA,US,40.69,-75.1,6580
+08887,STANDARD,0,Three Bridges,,,NJ,Hunterdon County,America/New_York,908,NA,US,40.52,-74.8,890
+08888,PO BOX,0,Whitehouse,,,NJ,Hunterdon County,America/New_York,908,NA,US,40.62,-74.76,324
+08889,STANDARD,0,Whitehouse Station,White Hse Sta,White House Station,NJ,Hunterdon County,America/New_York,908,NA,US,40.6,-74.76,10050
+08890,PO BOX,0,Zarephath,,,NJ,Somerset County,America/New_York,"732, 848, 908",NA,US,40.54,-74.58,32
+08899,STANDARD,0,Edison,,,NJ,Middlesex County,America/New_York,"732, 848, 908",NA,US,40.52,-74.36,0
+08901,STANDARD,0,New Brunswick,,,NJ,Middlesex County,America/New_York,"732, 848",NA,US,40.48,-74.44,35210
+08902,STANDARD,0,North Brunswick,"N Brunswick, New Brunswick",,NJ,Middlesex County,America/New_York,"732, 848",NA,US,40.45,-74.48,40200
+08903,PO BOX,0,New Brunswick,,,NJ,Middlesex County,America/New_York,732,NA,US,40.48,-74.44,1923
+08904,STANDARD,0,Highland Park,New Brunswick,,NJ,Middlesex County,America/New_York,"732, 848",NA,US,40.5,-74.42,13200
+08905,UNIQUE,1,New Brunswick,,Wachovia,NJ,Middlesex County,America/New_York,732,NA,US,40.48,-74.44,0
+08906,PO BOX,0,New Brunswick,Edison,Kilmer Gmf,NJ,Middlesex County,America/New_York,732,NA,US,40.48,-74.44,261
+08922,UNIQUE,1,New Brunswick,,Prudential Mutual Fund Servi,NJ,Middlesex County,America/New_York,732,NA,US,40.48,-74.45,0
+08933,UNIQUE,0,New Brunswick,,Johnson & Johnson,NJ,Middlesex County,America/New_York,732,NA,US,40.48,-74.44,0
+08988,UNIQUE,1,New Brunswick,,Merrill Lynch,NJ,Middlesex County,America/New_York,732,NA,US,40.45,-74.48,0
+08989,UNIQUE,0,New Brunswick,,Merrill Lynch,NJ,Middlesex County,America/New_York,732,NA,US,40.48,-74.44,0
